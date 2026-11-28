@@ -182,3 +182,4 @@
 #files .music-text small{color:var(--muted);font-size:12px}
 #files .music-controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}#files .music-controls select{width:auto;min-height:32px;padding:4px 8px}
 #files .music-controls input[type=range]{width:110px}
+.log-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}.log-tools label{margin:0}.log-tools select{width:auto}.log-view{min-height:240px;max-height:60vh;font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-all}
