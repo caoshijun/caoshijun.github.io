@@ -979,7 +979,6 @@
   "sd.shuffle": "Zufällig",
   "about.hardwareTitle": "Hardware",
   "about.hardware": "Klassischer ESP32 · 4 MB Flash · 320×240-Bildschirm · XPT2046-Touch. Es gibt vier Firmwares: die Boards CYD und E32R28T, jeweils mit ILI9341- oder ST7789-Bildschirm; die Zeile oben zeigt Firmware-Version, Board und Bildschirm-Controller dieses Geräts. Der CYD hat einen Lichtsensor für automatische Helligkeit, der E32R28T einen Verstärker. Der Touch wird beim ersten Start kalibriert und lässt sich über Zahnrad → System → Anzeige oder in der Gerätewartung neu kalibrieren.",
-  "about.v312": "Touch-Kalibrierung beim ersten Start (und auf Wunsch), die Info-Seite am Gerät zeigt den Bildschirm-Controller, der Web-Installer bietet eine wählbare Schreibgeschwindigkeit, und diese Seite wurde aktualisiert.",
   "about.changelog": "Vollständiges Änderungsprotokoll ↗",
   "alarm.srcStation": "Radio",
   "alarm.tabCard": "SD-Karte",
@@ -1019,5 +1018,6 @@
   "burn.now": "Einbrennen jetzt auffrischen",
   "burn.confirm": "30 s Vollbildfarben gegen Einbrennen zeigen? Berührung beendet.",
   "led.scale": "Helligkeit folgt dem Bildschirm",
-  "about.v330": "Bildschirmschoner und Nachtuhr (wandernd, gedimmt), Einbrennschutz (Pixelverschiebung, tägliche Auffrischung, Panel-Schlaf), LED-Helligkeit folgt dem Bildschirm, Geräteprotokoll auf der Webseite; Radio-Aussetzer behoben, weniger CPU beim Dekodieren."
+  "about.v330": "Bildschirmschoner und Nachtuhr (wandernd, gedimmt), Einbrennschutz (Pixelverschiebung, tägliche Auffrischung, Panel-Schlaf), LED-Helligkeit folgt dem Bildschirm, Geräteprotokoll auf der Webseite; Radio-Aussetzer behoben, weniger CPU beim Dekodieren.",
+  "about.v331": "USB-Einrichtungsseite repariert, mit scharfen Bildschirmfotos (PNG 1x-4x, automatisch aktualisieren und speichern, Übertragung mit 2000000 Baud), auch während Kalibrierung und Verbindungsaufbau."
 }

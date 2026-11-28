@@ -979,7 +979,6 @@
   "sd.shuffle": "Shuffle",
   "about.hardwareTitle": "Hardware",
   "about.hardware": "Classic ESP32 · 4 MB flash · 320×240 screen · XPT2046 touch. There are four firmwares: the CYD and E32R28T boards, each with an ILI9341 or ST7789 screen; the line above shows this device's firmware version, board and screen controller. The CYD has a light sensor, so brightness can follow the room; the E32R28T has an amplifier. Touch is calibrated on first boot and can be redone from the device gear → System → Display or from Device maintenance.",
-  "about.v312": "Touch calibration on first boot (and on demand), the device About page shows the screen controller, the web installer lets you choose the write speed, and this page was updated.",
   "about.changelog": "Full changelog ↗",
   "alarm.srcStation": "Radio",
   "alarm.tabCard": "SD card",
@@ -1019,5 +1018,6 @@
   "burn.now": "Refresh burn-in now",
   "burn.confirm": "Show full-screen colours for 30 s to reduce burn-in? A touch ends it.",
   "led.scale": "Brightness follows the screen",
-  "about.v330": "Screensaver and night clock (drifting, dimmed), burn-in protection (pixel shift, daily refresh, panel sleep when off), LED brightness following the screen, device log in the web page; radio drop-out fixed, less CPU for decoding and the radio page."
+  "about.v330": "Screensaver and night clock (drifting, dimmed), burn-in protection (pixel shift, daily refresh, panel sleep when off), LED brightness following the screen, device log in the web page; radio drop-out fixed, less CPU for decoding and the radio page.",
+  "about.v331": "USB setup page fixed, with crisp screenshots (PNG 1x-4x, auto refresh and save, 2000000-baud transfer), also during the first-boot calibration and connection wait."
 }

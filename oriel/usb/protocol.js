@@ -3,11 +3,12 @@
  class ScreenDecoder {
   constructor(){this.reset();}
   reset(){this.frame=null;this.position=0;this.token=null;}
+  progress(){return this.frame?this.position/(this.frame.width*this.frame.height):0;}
   accept(msg){
    if(msg.op==='screen'){
     this.reset();
     if(!((msg.width===320&&msg.height===240)||(msg.width===240&&msg.height===320))||!Number.isInteger(msg.token)||msg.token<0||msg.token>0xffffffff)throw Error('Invalid screen header');
-    this.frame={width:msg.width,height:msg.height,pixels:new Uint8ClampedArray(msg.width*msg.height*4),token:msg.token};return null;
+    this.frame={width:msg.width,height:msg.height,pixels:new Uint8ClampedArray(msg.width*msg.height*4),token:msg.token,view:typeof msg.view==='string'?msg.view.replace(/[^a-z0-9-]/gi,''):''};return null;
    }
    if(msg.op==='pixels'){
     if(!this.frame||typeof msg.data!=='string'||!msg.data.length||msg.data.length%8||!/^[0-9a-f]+$/i.test(msg.data))throw Error('Invalid screen chunk');

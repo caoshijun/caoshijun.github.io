@@ -979,7 +979,6 @@
   "sd.shuffle": "Aleatorio",
   "about.hardwareTitle": "Hardware",
   "about.hardware": "ESP32 clásico · 4 MB de flash · pantalla 320×240 · táctil XPT2046. Hay cuatro firmwares: placas CYD y E32R28T, cada una con pantalla ILI9341 o ST7789; la línea de arriba muestra la versión, la placa y el controlador de pantalla de este dispositivo. La CYD tiene sensor de luz para brillo automático; la E32R28T, amplificador. La pantalla táctil se calibra en el primer arranque y puede recalibrarse desde el engranaje → Sistema → Pantalla o en Mantenimiento.",
-  "about.v312": "Calibración táctil en el primer arranque (y cuando se quiera), la página Acerca de del dispositivo muestra el controlador de pantalla, el instalador web permite elegir la velocidad de escritura y esta página se actualizó.",
   "about.changelog": "Historial completo de cambios ↗",
   "alarm.srcStation": "Radio",
   "alarm.tabCard": "Tarjeta SD",
@@ -1019,5 +1018,6 @@
   "burn.now": "Refrescar quemado ahora",
   "burn.confirm": "¿Mostrar colores a pantalla completa 30 s contra el quemado? Un toque lo termina.",
   "led.scale": "El brillo sigue a la pantalla",
-  "about.v330": "Salvapantallas y reloj nocturno (móviles, atenuados), protección contra quemado (desplazamiento de píxeles, refresco diario, reposo del panel), brillo del LED según la pantalla, registro del dispositivo en la web; cortes de radio corregidos, menos CPU al decodificar."
+  "about.v330": "Salvapantallas y reloj nocturno (móviles, atenuados), protección contra quemado (desplazamiento de píxeles, refresco diario, reposo del panel), brillo del LED según la pantalla, registro del dispositivo en la web; cortes de radio corregidos, menos CPU al decodificar.",
+  "about.v331": "Página de configuración USB corregida, con capturas nítidas (PNG 1x-4x, actualizar y guardar automáticamente, transferencia a 2000000 baudios), también durante la calibración y la espera de conexión."
 }

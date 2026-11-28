@@ -979,7 +979,6 @@
   "sd.shuffle": "Aléatoire",
   "about.hardwareTitle": "Matériel",
   "about.hardware": "ESP32 classique · flash 4 Mo · écran 320×240 · tactile XPT2046. Quatre firmwares existent : cartes CYD et E32R28T, chacune avec écran ILI9341 ou ST7789 ; la ligne ci-dessus indique la version, la carte et le contrôleur d’écran de cet appareil. La CYD a un capteur de lumière pour la luminosité automatique ; la E32R28T un amplificateur. Le tactile est calibré au premier démarrage et peut être refait depuis l’engrenage → Système → Affichage ou dans Maintenance.",
-  "about.v312": "Calibrage tactile au premier démarrage (et à la demande), la page À propos de l’appareil affiche le contrôleur d’écran, l’installateur web permet de choisir la vitesse d’écriture, et cette page a été mise à jour.",
   "about.changelog": "Historique complet des versions ↗",
   "alarm.srcStation": "Radio",
   "alarm.tabCard": "Carte SD",
@@ -1019,5 +1018,6 @@
   "burn.now": "Rafraîchir le marquage",
   "burn.confirm": "Afficher des couleurs plein écran 30 s contre le marquage ? Un toucher l’arrête.",
   "led.scale": "Luminosité selon l’écran",
-  "about.v330": "Économiseur et horloge de nuit (mobiles, atténués), protection contre le marquage (décalage de pixels, rafraîchissement quotidien, veille du panneau), luminosité de la LED selon l’écran, journal de l’appareil sur la page web ; coupures radio corrigées, moins de CPU au décodage."
+  "about.v330": "Économiseur et horloge de nuit (mobiles, atténués), protection contre le marquage (décalage de pixels, rafraîchissement quotidien, veille du panneau), luminosité de la LED selon l’écran, journal de l’appareil sur la page web ; coupures radio corrigées, moins de CPU au décodage.",
+  "about.v331": "Page de configuration USB corrigée, avec captures nettes (PNG 1x-4x, actualisation et enregistrement automatiques, transfert à 2000000 bauds), aussi pendant l’étalonnage et l’attente de connexion."
 }
