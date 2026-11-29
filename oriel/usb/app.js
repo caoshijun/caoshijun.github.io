@@ -7,6 +7,22 @@ let frame=null,started=0,autoTimer=null;  // frame: the last complete screen {wi
 // ({"op":"baud"}) and reopens the port at it; no answer there within 3 s: back to 115200.
 let baud=115200,switching=false,upgraded=false,verifyTimer=null;
 const wantedBaud=()=>Number($('speed')?.value||115200);
+// A screenshot whose lines arrive damaged is asked for again (twice); still damaged: one
+// speed lower (2000000 -> 921600 -> 115200), then again. failed: the rest of the broken
+// frame is skipped until its end (or 1.5 s of quiet).
+let attempts=0,failed=false,failTimer=null,recapture=false;
+function screenFailed(reason){
+ failed=true;decoder.reset();clearTimeout(failTimer);failTimer=setTimeout(retryScreen,1500);
+ status.textContent='屏幕数据有误（'+reason+'），正在重试…';
+}
+function retryScreen(){
+ clearTimeout(failTimer);failTimer=null;failed=false;++attempts;
+ if(attempts<=2){decoder.reset();started=Date.now();writer.write(encoder.encode('\nORIEL '+JSON.stringify({op:'screen'})+'\n')).catch(()=>finish());return;}
+ const lower=baud>921600?921600:baud>115200?115200:0;
+ finish();
+ if(lower&&attempts<=6){attempts=0;recapture=true;status.textContent='传输出错，改用 '+lower+' 波特率重试…';send({op:'baud',rate:lower}).catch(e=>status.textContent=e.message);return;}
+ attempts=0;status.textContent='截图多次出错，请检查数据线后重试';
+}
 function controls(){
  $('connect').disabled=!!port;$('disconnect').disabled=!port;$('capture').disabled=!writer||busy;$('save').disabled=!writer||busy||!info?.setup;
  if($('shot'))$('shot').disabled=!frame;
@@ -24,7 +40,7 @@ async function send(value){
   if(value.op==='info'&&busy)handshake=setInterval(()=>{if(writer)writer.write(bytes).catch(()=>finish());},2000);
  }catch(e){finish();throw e;}
 }
-function capture(){if(!writer||busy)return;decoder.reset();started=Date.now();send({op:'screen'}).catch(e=>status.textContent=e.message);}
+function capture(){if(!writer||busy)return;decoder.reset();attempts=0;started=Date.now();send({op:'screen'}).catch(e=>status.textContent=e.message);}
 // Auto refresh: the next screenshot 2 s after the last one ends (the screen changes on its own
 // while it scans, connects or calibrates).
 function scheduleAuto(){clearTimeout(autoTimer);autoTimer=null;if($('auto')?.checked&&writer&&!busy)autoTimer=setTimeout(capture,2000);}
@@ -64,22 +80,26 @@ async function readLoop(){
  if(msg.op&&msg.op!==activeOp&&!(activeOp==='screen'&&['pixels','screen-end'].includes(msg.op)))continue;
  if(msg.error)throw Error(msg.error);
  if(['screen','pixels','screen-end'].includes(msg.op)){
-  const done=decoder.accept(msg);
+  if(failed){clearTimeout(failTimer);failTimer=setTimeout(retryScreen,msg.op==='screen-end'?0:1500);continue;}
+  let done;try{done=decoder.accept(msg);}catch(e){screenFailed(e.message);continue;}
   if(!done){if(msg.op==='pixels')status.textContent='正在接收屏幕… '+Math.floor(decoder.progress()*100)+'%';continue;}
   canvas.width=done.width;canvas.height=done.height;canvas.getContext('2d').putImageData(new ImageData(done.pixels,done.width,done.height),0,0);
   frame={width:done.width,height:done.height,view:done.view,at:Date.now()};
   status.textContent='屏幕已刷新：'+(done.view||'')+' · '+done.width+'×'+done.height+' · '+((Date.now()-started)/1000).toFixed(1)+' s';
-  finish();if($('autoSave')?.checked)savePng();continue;
+  attempts=0;finish();if($('autoSave')?.checked)savePng();continue;
  }
  finish();
  if(msg.op==='baud'){finish();setTimeout(()=>upgrade(msg.rate),0);continue;}
- if(msg.op==='info'){info=msg;clearTimeout(verifyTimer);verifyTimer=null;controls();status.textContent=`版本：${msg.version}${msg.board?' · '+msg.board+' · '+msg.controller:''}\n配网模式：${msg.setup?'是':'否'}\nIP：${msg.ip||'未联网'}${msg.view?'\n当前画面：'+msg.view:''}`;
+ if(msg.op==='info'){info=msg;clearTimeout(verifyTimer);verifyTimer=null;if(recapture){recapture=false;setTimeout(capture,0);}controls();status.textContent=`版本：${msg.version}${msg.board?' · '+msg.board+' · '+msg.controller:''}\n配网模式：${msg.setup?'是':'否'}\nIP：${msg.ip||'未联网'}${msg.view?'\n当前画面：'+msg.view:''}`;
   status.textContent+='\n串口：'+baud+' 波特';
   $('lan').hidden=!msg.ip;if(msg.ip){const url=new URL('http://'+msg.ip);$('lan').href=url.origin;}
-  if(!upgraded&&baud===115200&&wantedBaud()>115200){upgraded=true;setTimeout(()=>send({op:'baud',rate:wantedBaud()}).catch(e=>status.textContent=e.message),0);}
+  if(!upgraded&&!recapture&&baud===115200&&wantedBaud()>115200){upgraded=true;setTimeout(()=>send({op:'baud',rate:wantedBaud()}).catch(e=>status.textContent=e.message),0);}
  }else if(msg.op==='touch'){decoder.reset();started=Date.now();await send({op:'screen'});}
  else if(msg.saved){info=null;decoder.reset();controls();status.textContent='配置已保存，设备正在重启，请断开后重新连接。';}
- }catch(e){decoder.reset();finish();status.textContent='设备响应：'+e.message;}}
+ }catch(e){
+  // A broken line (JSON) in the middle of a screenshot: retry like a damaged chunk.
+  if(activeOp==='screen'&&busy&&e instanceof SyntaxError){screenFailed('line');continue;}
+  decoder.reset();finish();status.textContent='设备响应：'+e.message;}}
  if(pending.length>8192)throw Error('串口数据过长');
  }}catch(e){if(!closing)status.textContent='连接中断：'+e.message;}
  finally{reader.releaseLock();reader=null;if(!closing&&!switching){status.textContent='设备已断开，请重新连接';setTimeout(disconnect,0);}}

@@ -12,6 +12,10 @@
    }
    if(msg.op==='pixels'){
     if(!this.frame||typeof msg.data!=='string'||!msg.data.length||msg.data.length%8||!/^[0-9a-f]+$/i.test(msg.data))throw Error('Invalid screen chunk');
+    // Firmware v3.3.2+: where the chunk starts and the sum of its values (bytes lost or
+    // changed on the way show here instead of as a shifted picture).
+    if(msg.at!==undefined&&msg.at!==this.position)throw Error('Lost screen data');
+    if(msg.sum!==undefined){let sum=0;for(let i=0;i<msg.data.length;i+=4)sum=(sum+parseInt(msg.data.slice(i,i+4),16))&0xffff;if(sum!==msg.sum)throw Error('Damaged screen data');}
     for(let i=0;i<msg.data.length;i+=8){
      const count=parseInt(msg.data.slice(i,i+4),16),color=parseInt(msg.data.slice(i+4,i+8),16);
      if(!count||this.position+count>this.frame.width*this.frame.height)throw Error('Invalid run');
