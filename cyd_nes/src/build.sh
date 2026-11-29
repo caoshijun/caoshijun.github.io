@@ -34,7 +34,12 @@ directories:
 YAML
 common="-DOPTIMIZATION_FLAGS -Ofast -ffunction-sections -fdata-sections -funroll-loops -fno-tree-vectorize -frename-registers -fno-plt -flto -DSCREEN_SWAP_BYTES -DCHEAP_YELLOW_DISPLAY_CONF -DANEMOIA_EMBED_ROM_FONT"
 mkdir -p "$root/build"
-for display in st7789 ili9341; do
+for variant in cyd_st7789 cyd_ili9341 e32r28t_st7789 e32r28t_ili9341; do
+ display="${variant##*_}"
+ boardflags=""
+ if [[ "$variant" == e32r28t_* ]]; then
+  boardflags="-DANEMOIA_E32R28T"
+ fi
  cp "$root/Anemoia-ESP32/User_Setups/CYD/User_Setup.h" "$work/user/libraries/TFT_eSPI/User_Setup.h"
  flags="-UFRAMESKIP"
  if [[ "$display" == ili9341 ]]; then
@@ -47,5 +52,5 @@ p.write_text(s)
 PY
   flags="-DFRAMESKIP"
  fi
- "$cli" --config-file "$work/arduino.yaml" compile --fqbn 'esp32:esp32:esp32:PartitionScheme=custom,EventsCore=0'   --build-property "compiler.cpp.extra_flags=$common -fno-exceptions -fno-rtti $flags"   --build-property "compiler.c.extra_flags=$common $flags"   --build-path "$work/build-$display" --output-dir "$root/build/$display" "$work/Anemoia-ESP32"
+ "$cli" --config-file "$work/arduino.yaml" compile --fqbn 'esp32:esp32:esp32:PartitionScheme=custom,EventsCore=0'   --build-property "compiler.cpp.extra_flags=$common -fno-exceptions -fno-rtti $flags $boardflags"   --build-property "compiler.c.extra_flags=$common $flags $boardflags"   --build-path "$work/build-$variant" --output-dir "$root/build/$variant" "$work/Anemoia-ESP32"
 done

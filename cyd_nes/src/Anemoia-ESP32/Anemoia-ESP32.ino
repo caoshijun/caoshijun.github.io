@@ -70,7 +70,14 @@ void setup()
 
 #ifndef COMPOSITE_VIDEO
     if (runtime_config.backlight) initBacklight();
+#ifdef ANEMOIA_E32R28T
+    digitalWrite(4, HIGH);
+    pinMode(4, OUTPUT);
+#endif
     setupI2SDAC();
+#ifdef ANEMOIA_E32R28T
+    digitalWrite(4, LOW);
+#endif
 
     // Initialize TFT screen
     screen.begin();

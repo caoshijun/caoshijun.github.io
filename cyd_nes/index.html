@@ -26,12 +26,14 @@
     <div class="console" aria-label="NES 游戏机示意图"><div class="console-top"><span>CYD NES</span><span>320 × 240</span></div><div class="screen"><div class="screen-game">NES</div><div class="screen-label">READY TO PLAY</div></div><div class="console-bottom"><div class="dpad">✚</div><div class="keys"><span>B</span><span>A</span></div></div></div>
   </section>
   <section class="install wrap" id="install">
-    <div class="heading"><div><p class="eyebrow">选择你的设备</p><h2>选择屏幕，连接 CYD。</h2></div><p>按实际屏幕控制器选择版本。两种固件使用串口控制器、横屏和 80 MHz SD 读取。</p></div>
+    <div class="heading"><div><p class="eyebrow">选择你的设备</p><h2>选择屏幕，连接 CYD。</h2></div><p>按实际屏幕控制器选择版本。请选择开发板和屏幕型号。所有版本均使用串口控制器、横屏和 80 MHz SD 读取。</p></div>
     <div class="columns">
-      <fieldset class="models"><legend>屏幕型号</legend>
-        <label class="model"><input type="radio" name="screen" value="ili9341"><span><strong>ILI9341</strong><small>40 MHz · 横屏</small></span></label>
-        <label class="model"><input type="radio" name="screen" value="st7789"><span><strong>ST7789</strong><small>80 MHz · 横屏</small></span></label>
-        <p class="hint">屏幕型号请查看购买信息或原固件配置。</p>
+      <fieldset class="models"><legend>开发板与屏幕</legend>
+        <label class="model"><input type="radio" name="screen" value="ili9341"><span><strong>CYD · ILI9341</strong><small>40 MHz · 横屏</small></span></label>
+        <label class="model"><input type="radio" name="screen" value="st7789"><span><strong>CYD · ST7789</strong><small>80 MHz · 横屏</small></span></label>
+        <label class="model"><input type="radio" name="screen" value="e32r28t_ili9341"><span><strong>E32R28T · ILI9341</strong><small>40 MHz · 横屏</small></span></label>
+        <label class="model"><input type="radio" name="screen" value="e32r28t_st7789"><span><strong>E32R28T · ST7789</strong><small>80 MHz · 横屏</small></span></label>
+        <p class="hint">开发板和屏幕型号请查看购买信息或原固件配置。</p>
       </fieldset>
       <div class="card">
         <h3>连接设备</h3>
@@ -47,7 +49,9 @@
   <section id="setup" class="setup wrap"><div class="heading"><div><p class="eyebrow">安装完成</p><h2>准备游戏。</h2></div><p>使用 FAT32 格式的 microSD 卡，安装完成后插入 CYD。</p></div>
     <div class="steps"><article><h3>创建目录</h3><p>在 SD 卡上创建目录，将游戏放入其中。</p><code>/roms/nes/</code></article><article><h3>复制 ROM</h3><p>支持中文文件名、.nes 和 .zip。每个 ZIP 需要包含一个 .nes 文件。</p></article><article><h3>连接控制器</h3><p>使用 WebSerial 控制器或串口控制器适配器。启动 ZIP 游戏时需要先解压。</p><a href="https://jethomson.github.io/SerialGameControllerAdapter/WebSerialController.html">打开 WebSerial 控制器</a></article></div>
   </section>
-  <section id="source" class="source wrap"><div><p class="eyebrow">源码与固件</p><h2>继续开发。</h2><p>基于 Anemoia-ESP32，包含构建源码、中文字体和 ZIP 解压组件。</p></div><div class="links"><a href="src/README.md">构建说明</a><a href="firmware/ili9341/firmware.bin" download>ILI9341 应用固件</a><a href="firmware/st7789/firmware.bin" download>ST7789 应用固件</a><a href="https://github.com/Shim06/Anemoia-ESP32">上游项目</a></div></section>
+  <section id="source" class="source wrap"><div><p class="eyebrow">源码与固件</p><h2>继续开发。</h2><p>基于 Anemoia-ESP32，包含构建源码、中文字体和 ZIP 解压组件。</p></div><div class="links"><a href="src/README.md">构建说明</a><a href="firmware/ili9341/firmware.bin" download>CYD ILI9341 应用固件</a><a href="firmware/st7789/firmware.bin" download>CYD ST7789 应用固件</a>
+<a href="firmware/e32r28t_ili9341/firmware.bin" download>E32R28T ILI9341 应用固件</a>
+<a href="firmware/e32r28t_st7789/firmware.bin" download>E32R28T ST7789 应用固件</a><a href="https://github.com/Shim06/Anemoia-ESP32">上游项目</a></div></section>
 </main>
 <footer class="wrap footer"><span>CYD NES · 基于 Anemoia-ESP32</span><a href="vendor/esp-web-tools/LICENSE">ESP Web Tools 许可</a></footer>
 </body>

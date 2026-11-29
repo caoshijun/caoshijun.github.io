@@ -58,5 +58,65 @@
       "size": 1482928,
       "sha256": "74148b5c62a6fbda57043c7110ccdc0fc4298f85770c50d99026726687315944"
     }
+  ],
+  "e32r28t_ili9341": [
+    {
+      "name": "bootloader.bin",
+      "offset": 4096,
+      "path": "firmware/e32r28t_ili9341/bootloader.bin",
+      "size": 24928,
+      "sha256": "a284abdd0e4339f9ae18030953606a21d9d2f86d41d78ac46d606226f03ba939"
+    },
+    {
+      "name": "partitions.bin",
+      "offset": 32768,
+      "path": "firmware/e32r28t_ili9341/partitions.bin",
+      "size": 3072,
+      "sha256": "9def827c7df1aacfe36aed3aa15184c87fe497c0ce0426c1ba7f3f3e61551b8e"
+    },
+    {
+      "name": "boot_app0.bin",
+      "offset": 57344,
+      "path": "firmware/e32r28t_ili9341/boot_app0.bin",
+      "size": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "name": "firmware.bin",
+      "offset": 65536,
+      "path": "firmware/e32r28t_ili9341/firmware.bin",
+      "size": 1483152,
+      "sha256": "a4325bd886cb1babe824356ab32dbb092ac3ab8305825522890ed1cce57ee5bf"
+    }
+  ],
+  "e32r28t_st7789": [
+    {
+      "name": "bootloader.bin",
+      "offset": 4096,
+      "path": "firmware/e32r28t_st7789/bootloader.bin",
+      "size": 24928,
+      "sha256": "a284abdd0e4339f9ae18030953606a21d9d2f86d41d78ac46d606226f03ba939"
+    },
+    {
+      "name": "partitions.bin",
+      "offset": 32768,
+      "path": "firmware/e32r28t_st7789/partitions.bin",
+      "size": 3072,
+      "sha256": "9def827c7df1aacfe36aed3aa15184c87fe497c0ce0426c1ba7f3f3e61551b8e"
+    },
+    {
+      "name": "boot_app0.bin",
+      "offset": 57344,
+      "path": "firmware/e32r28t_st7789/boot_app0.bin",
+      "size": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "name": "firmware.bin",
+      "offset": 65536,
+      "path": "firmware/e32r28t_st7789/firmware.bin",
+      "size": 1483456,
+      "sha256": "9b131d630f4cb60207b30514cdd412d381a9191f891ebe5211eefffee919ec33"
+    }
   ]
 }

@@ -15,7 +15,7 @@ async function selectVariant(variant) {
   selected = variant;
   verified = false;
   button.disabled = true;
-  $('selected').textContent = variant.toUpperCase();
+  $('selected').textContent = (variant.startsWith('e32r28t_') ? 'E32R28T · ' : 'CYD · ') + variant.split('_').pop().toUpperCase();
   status.textContent = '正在校验固件…';
   try {
     const [catalogResponse, manifestResponse] = await Promise.all([
