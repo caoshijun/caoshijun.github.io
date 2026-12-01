@@ -1038,5 +1038,6 @@
   "update.changelog": "Novedades",
   "update.dismiss": "Ignorar esta versión",
   "update.usbOnly": "Se actualiza desde un ordenador por USB en el instalador web (el dispositivo no tiene espacio para actualizar por red). Deja Erase device sin marcar para conservar los ajustes.",
+  "about.v334": "Las estadísticas incluyen ahora el idioma de la interfaz (dispositivos) y el del instalador (grabaciones); la web ya no muestra «Nueva versión» cuando el firmware está al día.",
   "about.v333": "Comprobación de actualizaciones (semanal, en el menú y la web, desactivable); el instalador conserva versiones anteriores para grabarlas a mano."
 }

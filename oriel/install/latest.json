@@ -1,16 +1,16 @@
 {
   "project": "Oriel",
-  "version": "v3.3.3",
+  "version": "v3.3.4",
   "date": "2026-11-30",
   "url": "https://caoshijun.github.io/oriel/install/",
   "changelog": "https://caoshijun.github.io/oriel/install/CHANGELOG.md",
   "notes": {
-    "de": "Update-Prüfung (wöchentlich, im Menü und auf der Webseite angezeigt, abschaltbar); der Installer behält frühere Versionen zum manuellen Flashen.",
-    "en": "Update check (weekly, shown in the menu and the web page, can be turned off); the installer keeps earlier releases so an older firmware can be flashed by hand.",
-    "es": "Comprobación de actualizaciones (semanal, en el menú y la web, desactivable); el instalador conserva versiones anteriores para grabarlas a mano.",
-    "fr": "Vérification des mises à jour (hebdomadaire, dans le menu et la page web, désactivable) ; l’installateur garde les versions précédentes pour un flashage manuel.",
-    "ja": "更新の確認（毎週、メニューと Web で通知、オフ可）。書き込みページに過去のバージョンを残し、古いファームウェアも手動で書き込めます。",
-    "ko": "업데이트 확인(매주, 메뉴와 웹에 표시, 끌 수 있음). 설치 페이지에 이전 버전을 보관해 옛 펌웨어도 직접 설치할 수 있습니다.",
-    "zh": "版本检测（每周检查新版本，菜单与网页提示，可关闭）；刷机页保留历史版本，可选择旧固件手动刷入。"
+    "de": "Statistik enthält jetzt die Anzeigesprache (Geräte) und die Sprache der Installer-Seite (Flashvorgänge); die Webseite meldet keine „Neue Version“ mehr, wenn die Firmware aktuell ist.",
+    "en": "Statistics now include the display language (devices) and the installer page language (flashes); the web page no longer shows “New version” when the firmware is up to date.",
+    "es": "Las estadísticas incluyen ahora el idioma de la interfaz (dispositivos) y el del instalador (grabaciones); la web ya no muestra «Nueva versión» cuando el firmware está al día.",
+    "fr": "Les statistiques incluent désormais la langue de l’interface (appareils) et celle de l’installateur (flashages) ; la page web n’affiche plus « Nouvelle version » quand le firmware est à jour.",
+    "ja": "統計に表示言語（デバイス）と書き込みページの言語（書き込み）を追加。最新版でも Web に「新しいバージョン」が出る不具合を修正。",
+    "ko": "통계에 표시 언어(기기)와 설치 페이지 언어(플래시)를 추가했습니다. 최신 펌웨어인데도 웹에 ‘새 버전’이 표시되던 문제를 고쳤습니다.",
+    "zh": "设备统计增加界面语言，刷机统计增加刷机页语言；修复网页后台在已是最新版时仍显示「发现新版本」。"
   }
 }

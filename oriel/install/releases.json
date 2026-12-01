@@ -1,7 +1,187 @@
 {
   "project": "Oriel",
-  "latest": "v3.3.3",
+  "latest": "v3.3.4",
   "releases": [
+    {
+      "project": "Oriel",
+      "version": "v3.3.4",
+      "date": "2026-11-30",
+      "chipFamily": "ESP32",
+      "flashBytes": 4194304,
+      "width": 320,
+      "height": 240,
+      "touch": "XPT2046",
+      "variants": [
+        {
+          "id": "cyd_ili9341",
+          "board": "CYD",
+          "controller": "ILI9341",
+          "label": "CYD \u00b7 ILI9341",
+          "spiMHz": 40,
+          "inverted": false,
+          "manifest": "./manifests/v3.3.4/cyd_ili9341.json",
+          "download": "./downloads/Oriel-CYD-ILI9341-v3.3.4.zip",
+          "files": [
+            {
+              "name": "bootloader.bin",
+              "path": "./firmware/v3.3.4/cyd_ili9341/bootloader.bin",
+              "offset": 4096,
+              "bytes": 17536,
+              "sha256": "eb0806f0bce29529a3108c352c6b615c4d201bcd987eaea3c4f65a5e32b17d9a"
+            },
+            {
+              "name": "partitions.bin",
+              "path": "./firmware/v3.3.4/cyd_ili9341/partitions.bin",
+              "offset": 32768,
+              "bytes": 3072,
+              "sha256": "0a8d1d639f18bf01f729aff519ad9007e51c3d4ac1d0ce7c8dfaee4e4a59400c"
+            },
+            {
+              "name": "boot_app0.bin",
+              "path": "./firmware/v3.3.4/cyd_ili9341/boot_app0.bin",
+              "offset": 57344,
+              "bytes": 8192,
+              "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+            },
+            {
+              "name": "firmware.bin",
+              "path": "./firmware/v3.3.4/cyd_ili9341/firmware.bin",
+              "offset": 65536,
+              "bytes": 3875952,
+              "sha256": "ec0a6f2bcf2a92aa9f62d27a2f1f3328aaf5655bc08c7b5ee8712a2ea77523a0"
+            }
+          ],
+          "totalBytes": 3904752,
+          "applicationBytes": 3875952
+        },
+        {
+          "id": "cyd_st7789",
+          "board": "CYD",
+          "controller": "ST7789",
+          "label": "CYD \u00b7 ST7789",
+          "spiMHz": 40,
+          "inverted": false,
+          "manifest": "./manifests/v3.3.4/cyd_st7789.json",
+          "download": "./downloads/Oriel-CYD-ST7789-v3.3.4.zip",
+          "files": [
+            {
+              "name": "bootloader.bin",
+              "path": "./firmware/v3.3.4/cyd_st7789/bootloader.bin",
+              "offset": 4096,
+              "bytes": 17536,
+              "sha256": "eb0806f0bce29529a3108c352c6b615c4d201bcd987eaea3c4f65a5e32b17d9a"
+            },
+            {
+              "name": "partitions.bin",
+              "path": "./firmware/v3.3.4/cyd_st7789/partitions.bin",
+              "offset": 32768,
+              "bytes": 3072,
+              "sha256": "0a8d1d639f18bf01f729aff519ad9007e51c3d4ac1d0ce7c8dfaee4e4a59400c"
+            },
+            {
+              "name": "boot_app0.bin",
+              "path": "./firmware/v3.3.4/cyd_st7789/boot_app0.bin",
+              "offset": 57344,
+              "bytes": 8192,
+              "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+            },
+            {
+              "name": "firmware.bin",
+              "path": "./firmware/v3.3.4/cyd_st7789/firmware.bin",
+              "offset": 65536,
+              "bytes": 3875472,
+              "sha256": "ecb04cbadf6235243ab2f48b6a815bdaed507f93e1b8f244ac88852da5e18c15"
+            }
+          ],
+          "totalBytes": 3904272,
+          "applicationBytes": 3875472
+        },
+        {
+          "id": "e32r28t_ili9341",
+          "board": "E32R28T",
+          "controller": "ILI9341",
+          "label": "E32R28T \u00b7 ILI9341",
+          "spiMHz": 40,
+          "inverted": false,
+          "manifest": "./manifests/v3.3.4/e32r28t_ili9341.json",
+          "download": "./downloads/Oriel-E32R28T-ILI9341-v3.3.4.zip",
+          "files": [
+            {
+              "name": "bootloader.bin",
+              "path": "./firmware/v3.3.4/e32r28t_ili9341/bootloader.bin",
+              "offset": 4096,
+              "bytes": 17536,
+              "sha256": "eb0806f0bce29529a3108c352c6b615c4d201bcd987eaea3c4f65a5e32b17d9a"
+            },
+            {
+              "name": "partitions.bin",
+              "path": "./firmware/v3.3.4/e32r28t_ili9341/partitions.bin",
+              "offset": 32768,
+              "bytes": 3072,
+              "sha256": "0a8d1d639f18bf01f729aff519ad9007e51c3d4ac1d0ce7c8dfaee4e4a59400c"
+            },
+            {
+              "name": "boot_app0.bin",
+              "path": "./firmware/v3.3.4/e32r28t_ili9341/boot_app0.bin",
+              "offset": 57344,
+              "bytes": 8192,
+              "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+            },
+            {
+              "name": "firmware.bin",
+              "path": "./firmware/v3.3.4/e32r28t_ili9341/firmware.bin",
+              "offset": 65536,
+              "bytes": 3871104,
+              "sha256": "02efed714c34460db600b4d48a843d942105cf277407d82ab7a92116a73a487e"
+            }
+          ],
+          "totalBytes": 3899904,
+          "applicationBytes": 3871104
+        },
+        {
+          "id": "e32r28t_st7789",
+          "board": "E32R28T",
+          "controller": "ST7789",
+          "label": "E32R28T \u00b7 ST7789",
+          "spiMHz": 40,
+          "inverted": false,
+          "manifest": "./manifests/v3.3.4/e32r28t_st7789.json",
+          "download": "./downloads/Oriel-E32R28T-ST7789-v3.3.4.zip",
+          "files": [
+            {
+              "name": "bootloader.bin",
+              "path": "./firmware/v3.3.4/e32r28t_st7789/bootloader.bin",
+              "offset": 4096,
+              "bytes": 17536,
+              "sha256": "eb0806f0bce29529a3108c352c6b615c4d201bcd987eaea3c4f65a5e32b17d9a"
+            },
+            {
+              "name": "partitions.bin",
+              "path": "./firmware/v3.3.4/e32r28t_st7789/partitions.bin",
+              "offset": 32768,
+              "bytes": 3072,
+              "sha256": "0a8d1d639f18bf01f729aff519ad9007e51c3d4ac1d0ce7c8dfaee4e4a59400c"
+            },
+            {
+              "name": "boot_app0.bin",
+              "path": "./firmware/v3.3.4/e32r28t_st7789/boot_app0.bin",
+              "offset": 57344,
+              "bytes": 8192,
+              "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+            },
+            {
+              "name": "firmware.bin",
+              "path": "./firmware/v3.3.4/e32r28t_st7789/firmware.bin",
+              "offset": 65536,
+              "bytes": 3870672,
+              "sha256": "3b94430082481e6cd7396edd9c2c3a24010c206a318801d351d5c0ea3dcc02b2"
+            }
+          ],
+          "totalBytes": 3899472,
+          "applicationBytes": 3870672
+        }
+      ]
+    },
     {
       "project": "Oriel",
       "version": "v3.3.3",

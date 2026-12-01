@@ -1038,5 +1038,6 @@
   "update.changelog": "Neuerungen",
   "update.dismiss": "Diese Version ignorieren",
   "update.usbOnly": "Aktualisiert wird vom Computer per USB im Web-Installer (für Updates über das Netz fehlt der Speicher). Erase device nicht ankreuzen, um die Einstellungen zu behalten.",
+  "about.v334": "Statistik enthält jetzt die Anzeigesprache (Geräte) und die Sprache der Installer-Seite (Flashvorgänge); die Webseite meldet keine „Neue Version“ mehr, wenn die Firmware aktuell ist.",
   "about.v333": "Update-Prüfung (wöchentlich, im Menü und auf der Webseite angezeigt, abschaltbar); der Installer behält frühere Versionen zum manuellen Flashen."
 }
