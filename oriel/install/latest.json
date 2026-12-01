@@ -1,0 +1,16 @@
+{
+  "project": "Oriel",
+  "version": "v3.3.3",
+  "date": "2026-11-30",
+  "url": "https://caoshijun.github.io/oriel/install/",
+  "changelog": "https://caoshijun.github.io/oriel/install/CHANGELOG.md",
+  "notes": {
+    "de": "Update-Prüfung (wöchentlich, im Menü und auf der Webseite angezeigt, abschaltbar); der Installer behält frühere Versionen zum manuellen Flashen.",
+    "en": "Update check (weekly, shown in the menu and the web page, can be turned off); the installer keeps earlier releases so an older firmware can be flashed by hand.",
+    "es": "Comprobación de actualizaciones (semanal, en el menú y la web, desactivable); el instalador conserva versiones anteriores para grabarlas a mano.",
+    "fr": "Vérification des mises à jour (hebdomadaire, dans le menu et la page web, désactivable) ; l’installateur garde les versions précédentes pour un flashage manuel.",
+    "ja": "更新の確認（毎週、メニューと Web で通知、オフ可）。書き込みページに過去のバージョンを残し、古いファームウェアも手動で書き込めます。",
+    "ko": "업데이트 확인(매주, 메뉴와 웹에 표시, 끌 수 있음). 설치 페이지에 이전 버전을 보관해 옛 펌웨어도 직접 설치할 수 있습니다.",
+    "zh": "版本检测（每周检查新版本，菜单与网页提示，可关闭）；刷机页保留历史版本，可选择旧固件手动刷入。"
+  }
+}

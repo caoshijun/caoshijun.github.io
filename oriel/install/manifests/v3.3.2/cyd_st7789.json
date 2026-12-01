@@ -1,5 +1,5 @@
 {
-  "name": "Oriel E32R28T \u00b7 ILI9341",
+  "name": "Oriel CYD \u00b7 ST7789",
   "version": "v3.3.2",
   "new_install_prompt_erase": true,
   "new_install_improv_wait_time": 0,
@@ -8,19 +8,19 @@
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "../firmware/e32r28t_ili9341/bootloader.bin",
+          "path": "../../firmware/v3.3.2/cyd_st7789/bootloader.bin",
           "offset": 4096
         },
         {
-          "path": "../firmware/e32r28t_ili9341/partitions.bin",
+          "path": "../../firmware/v3.3.2/cyd_st7789/partitions.bin",
           "offset": 32768
         },
         {
-          "path": "../firmware/e32r28t_ili9341/boot_app0.bin",
+          "path": "../../firmware/v3.3.2/cyd_st7789/boot_app0.bin",
           "offset": 57344
         },
         {
-          "path": "../firmware/e32r28t_ili9341/firmware.bin",
+          "path": "../../firmware/v3.3.2/cyd_st7789/firmware.bin",
           "offset": 65536
         }
       ]

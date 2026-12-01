@@ -2,6 +2,22 @@
 
 本文件记录 Oriel（原名 CWBSM）固件各版本的变化，最新的在最前面。固件版本号见 `src/main.cpp` 中的 `FIRMWARE_VERSION`。
 
+## v3.3.3
+
+版本检测
+- 设备每周检查一次是否有新版本（连上网络并校时 1 分钟后检查；配网、播放电台或音乐时不检查；失败 6 小时后再试）。有新版本时，菜单的齿轮图标上出现红点，设备「关于」多一行「有新版本」，点开显示当前与最新版本和刷机页的二维码（升级需要用电脑通过 USB 在刷机页完成，设备存储空间不支持联网升级）。
+- 网页后台顶部显示「发现新版本」横幅（打开刷机页、更新说明、忽略此版本）；「系统 › 设备维护」新增「固件更新」卡片：每周检查开关（默认开）、立即检查、上次检查时间与结果、刷机页链接。
+- 检查经 Cloudflare Worker（oriel-update.caoshijun.workers.dev，代码在 tools/update-worker）：发送固件版本、型号和匿名设备编号（MAC 加盐的 SHA-256 前 8 字节），用于提示新版本和统计设备数量，不记录 IP 地址；Worker 无响应时改读 GitHub Pages 上的 latest.json。关闭检查后不发送任何信息。串口日志 UPDATE_CHECK。
+
+刷机页
+- 从 v3.3.2 起保留所有发布过的固件：每个版本有自己的目录（install/firmware/<版本>/、install/manifests/<版本>/），install/releases.json 列出全部版本。刷机页新增「固件版本」选择，默认最新版；选旧版本时提示降级可能丢失部分设置。也可用 ?version=v3.3.2 直接打开某个版本。
+- 新增 install/latest.json（最新版本、日期、各语言的一句更新说明、刷机页和更新记录链接），供设备检查新版本。
+- 发布时（tools/release.sh → build_public_site.py）从现有网站读取旧版本并按 SHA-256 校验后保留；网站上 v3.3.2 的旧式目录自动转换为 firmware/v3.3.2/。上传用的 installer 压缩包只含本次版本的固件。
+- 刷机统计：刷机结束时，刷机页把固件版本、型号和结果（ok，或失败所在的步骤，如 error_writing）发给 Worker 的 /flash，按天、版本、型号、结果和国家计数，不含设备编号和 IP 地址；本地打开的刷机页不发送。页脚有说明。统计页 /stats 新增「网页刷机」一节。
+
+构建
+- main 组件改用 -mtext-section-literals：main.cpp 很大，常量池与代码分开存放时，部分函数离常量超过 256 KB，链接报 “l32r: literal target out of range”。代价是固件增大约 18 KB。
+
 ## v3.3.2
 
 USB 截图

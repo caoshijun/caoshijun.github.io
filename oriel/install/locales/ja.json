@@ -26,7 +26,7 @@
  "model.compatibility": "本プロジェクトの従来型 ESP32、4 MB、320×240、XPT2046 用です。基板の配線を確認してください。",
  "model.wiring": "配線と検証範囲",
  "model.wiringText": "LCD CLK14 · MOSI13 · DC2 · CS15 · BL21。タッチ CLK25 · MOSI32 · MISO39 · CS33 · IRQ36。",
- "model.validation": "v3.3.2 の 4 つのファームウェアはビルドとパッケージ検査済み。CYD · ILI9341 と E32R28T · ST7789 は実機で確認済み。ESP32-S3 / C3 や他の解像度には対応しません。",
+ "model.validation": "v3.3.3 の 4 つのファームウェアはビルドとパッケージ検査済み。CYD · ILI9341 と E32R28T · ST7789 は実機で確認済み。ESP32-S3 / C3 や他の解像度には対応しません。",
  "browser.checking": "ブラウザーを確認中…",
  "browser.unsupported": "このブラウザーはシリアルポートに接続できません。PC の Chrome / Edge か Android の Chrome を使うか、ファームウェアをダウンロードしてください。",
  "browser.insecure": "HTTPS または localhost で開いてください。",
@@ -72,6 +72,7 @@
  "faq.mfaQ": "重要な MFA に使える？",
  "faq.mfaA": "PIN と暗号化保存がある試用版ですが、セキュアエレメント、Flash 暗号化、Secure Boot はありません。復旧コードと別の復旧手段を用意してください。",
  "footer.licenses": "第三者ライセンス",
+ "footer.stats": "書き込みが終わると、このページはファームウェアのバージョン、モデル、結果（成功、または失敗した段階）を Oriel の統計サービスに送信します。デバイス ID と IP アドレスは含まれません。",
  "manual": "使用説明書",
  "language": "言語",
  "browser.ready": "Web Serial 対応",
@@ -90,5 +91,8 @@
  "model.e32r28t_ili9341": "E32R28T（LCDwiki 2.8 インチ）、ILI9341 画面、アンプ付き、光センサーなし。",
  "model.e32r28t_st7789": "E32R28T（LCDwiki 2.8 インチ）、ST7789 画面、アンプ付き、光センサーなし。",
  "baud.label": "書き込み速度（ボーレート）",
- "baud.hint": "460800 はほとんどの USB シリアルチップで使えます。高速ほど速く書き込めますが、一部の CH340 / CP2102 や長いケーブルでは失敗することがあります。失敗したら低い速度で再試行してください。"
+ "baud.hint": "460800 はほとんどの USB シリアルチップで使えます。高速ほど速く書き込めますが、一部の CH340 / CP2102 や長いケーブルでは失敗することがあります。失敗したら低い速度で再試行してください。",
+ "version.label": "ファームウェアのバージョン",
+ "version.latest": "最新",
+ "version.oldNote": "旧バージョン：ダウングレードで一部の設定が失われることがあります。先に Web 画面で設定をバックアップしてください。書き込み後、デバイスが新しいバージョンを通知します。"
 }
