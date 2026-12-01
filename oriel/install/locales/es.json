@@ -94,5 +94,6 @@
  "baud.hint": "460800 sirve para la mayoría de chips USB serie. Velocidades mayores son más rápidas pero pueden fallar con algunos CH340 / CP2102 o cables largos; si falla, reintente con una menor.",
  "version.label": "Versión del firmware",
  "version.latest": "más reciente",
- "version.oldNote": "Versión anterior: volver atrás puede perder ajustes; exporta antes una copia de la configuración en la web. El dispositivo avisará luego de la versión nueva."
+ "version.oldNote": "Versión anterior: volver atrás puede perder ajustes; exporta antes una copia de la configuración en la web. El dispositivo avisará luego de la versión nueva.",
+ "release.summary": "<strong>v3.3.4 · cuatro firmwares: elige según la placa (CYD / E32R28T) y la pantalla (ILI9341 / ST7789).</strong> Al actualizar desde la v3.2 o posterior conservando los ajustes, deja sin marcar «Erase device». <a href=\"./TESTING.md\">Notas de grabación y lista de pruebas</a>."
 }

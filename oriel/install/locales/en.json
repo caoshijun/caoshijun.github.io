@@ -94,5 +94,6 @@
  "baud.hint": "460800 suits most USB serial chips. Higher rates are faster but may fail with some CH340 / CP2102 adapters or long cables; if flashing fails, retry at a lower rate.",
  "version.label": "Firmware version",
  "version.latest": "latest",
- "version.oldNote": "Older version: going back may lose some settings; export a configuration backup in the web page first. The device will then tell you a newer version exists."
+ "version.oldNote": "Older version: going back may lose some settings; export a configuration backup in the web page first. The device will then tell you a newer version exists.",
+ "release.summary": "<strong>v3.3.4 · four builds: choose by board (CYD / E32R28T) and display (ILI9341 / ST7789).</strong> When upgrading from v3.2 or later and keeping your settings, leave Erase device unchecked. <a href=\"./TESTING.md\">Flashing notes and test checklist</a>."
 }

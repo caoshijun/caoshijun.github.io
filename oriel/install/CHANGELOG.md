@@ -10,6 +10,7 @@
 - Worker：checks 与 flashes 表新增 language 列；已有数据库执行一次 tools/update-worker/migrations/0001_language.sql（保留原有数据），新数据库直接用 schema.sql。
 
 修复
+- 通过公网入口打开网页后台时，「日志」反复追加同样的日志：跨域时浏览器读不到 X-Log-Next 等响应头（未列入 Access-Control-Expose-Headers），页面每次都从头读取。设备现已公开这些响应头；页面读不到时改为整体替换显示，连旧固件也不再重复。
 - 网页后台在固件已是最新版时仍显示「发现新版本 v3.3.3（当前 v3.3.3）」：横幅的 display:flex 盖过了 hidden 属性。设备端的版本比较本身正确，「固件更新」卡片显示正常。
 
 ## v3.3.3

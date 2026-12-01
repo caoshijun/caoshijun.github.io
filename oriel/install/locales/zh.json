@@ -94,5 +94,6 @@
  "baud.hint": "默认 460800 适合大多数 USB 串口芯片。更高速率更快，但部分 CH340 / CP2102 或较长数据线可能失败；失败时请改用更低速率重试。",
  "version.label": "固件版本",
  "version.latest": "最新",
- "version.oldNote": "旧版本：降级可能丢失部分设置，建议先在网页后台导出配置备份；刷入后设备会提示有新版本。"
+ "version.oldNote": "旧版本：降级可能丢失部分设置，建议先在网页后台导出配置备份；刷入后设备会提示有新版本。",
+ "release.summary": "<strong>v3.3.4 · 四种固件：按开发板（CYD / E32R28T）和屏幕（ILI9341 / ST7789）选择。</strong>从 v3.2 起的版本升级、保留设置时不要勾选 Erase device。<a href=\"./TESTING.md\">查看烧录说明与测试清单</a>。"
 }

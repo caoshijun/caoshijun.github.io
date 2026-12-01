@@ -94,5 +94,6 @@
  "baud.hint": "460800 passt zu den meisten USB-Seriell-Chips. Höhere Raten sind schneller, können aber mit manchen CH340 / CP2102 oder langen Kabeln scheitern; dann mit niedrigerer Rate wiederholen.",
  "version.label": "Firmware-Version",
  "version.latest": "neueste",
- "version.oldNote": "Ältere Version: Ein Downgrade kann Einstellungen verlieren; vorher auf der Webseite eine Sicherung exportieren. Das Gerät meldet danach die neuere Version."
+ "version.oldNote": "Ältere Version: Ein Downgrade kann Einstellungen verlieren; vorher auf der Webseite eine Sicherung exportieren. Das Gerät meldet danach die neuere Version.",
+ "release.summary": "<strong>v3.3.4 · vier Firmware-Varianten: nach Board (CYD / E32R28T) und Display (ILI9341 / ST7789) wählen.</strong> Beim Update ab v3.2 mit Beibehaltung der Einstellungen „Erase device“ nicht aktivieren. <a href=\"./TESTING.md\">Hinweise zum Flashen und Testliste</a>."
 }
