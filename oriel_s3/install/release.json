@@ -1,6 +1,6 @@
 {
   "project": "Oriel S3",
-  "version": "s3v1.26",
+  "version": "s3v1.27",
   "date": "2026-12-02",
   "chipFamily": "ESP32-S3",
   "flashBytes": 16777216,
@@ -12,80 +12,80 @@
       "board": "Goouuu ESP32-S3",
       "controller": "ST7796",
       "label": "Goouuu S3 · ST7796",
-      "manifest": "./manifests/s3v1.26/goouuu_st7796.json",
-      "download": "./downloads/Oriel-S3-Goouuu-ST7796-s3v1.26.zip",
+      "manifest": "./manifests/s3v1.27/goouuu_st7796.json",
+      "download": "./downloads/Oriel-S3-Goouuu-ST7796-s3v1.27.zip",
       "files": [
         {
           "name": "bootloader.bin",
-          "path": "./firmware/s3v1.26/goouuu_st7796/bootloader.bin",
+          "path": "./firmware/s3v1.27/goouuu_st7796/bootloader.bin",
           "offset": 0,
           "bytes": 15104,
           "sha256": "0905aa47a55e7668e68d8df847f1a604ba2332eb5ced4b3c4e5265b5d37e26c4"
         },
         {
           "name": "partition-table.bin",
-          "path": "./firmware/s3v1.26/goouuu_st7796/partition-table.bin",
+          "path": "./firmware/s3v1.27/goouuu_st7796/partition-table.bin",
           "offset": 32768,
           "bytes": 3072,
           "sha256": "6731888b421c3946dac16356659877021e0f46dbd1c55abafa17989eb7265387"
         },
         {
           "name": "ota_data_initial.bin",
-          "path": "./firmware/s3v1.26/goouuu_st7796/ota_data_initial.bin",
+          "path": "./firmware/s3v1.27/goouuu_st7796/ota_data_initial.bin",
           "offset": 57344,
           "bytes": 8192,
           "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
         },
         {
           "name": "oriel_s3.bin",
-          "path": "./firmware/s3v1.26/goouuu_st7796/oriel_s3.bin",
+          "path": "./firmware/s3v1.27/goouuu_st7796/oriel_s3.bin",
           "offset": 65536,
-          "bytes": 4873952,
-          "sha256": "809e3336ea641bb6ce841de3388b0fd6e7038d02259914e48692bab6ad2a4180"
+          "bytes": 4877312,
+          "sha256": "73b209df10e9c165418abaf7b607d7c0b51e961016ffb2c83dd2d363e9e608e8"
         }
       ],
-      "totalBytes": 4900320,
-      "applicationBytes": 4873952
+      "totalBytes": 4903680,
+      "applicationBytes": 4877312
     },
     {
       "id": "jc3248w535c",
       "board": "JC3248W535C",
       "controller": "AXS15231B",
       "label": "JC3248W535C",
-      "manifest": "./manifests/s3v1.26/jc3248w535c.json",
-      "download": "./downloads/Oriel-S3-JC3248W535C-s3v1.26.zip",
+      "manifest": "./manifests/s3v1.27/jc3248w535c.json",
+      "download": "./downloads/Oriel-S3-JC3248W535C-s3v1.27.zip",
       "files": [
         {
           "name": "bootloader.bin",
-          "path": "./firmware/s3v1.26/jc3248w535c/bootloader.bin",
+          "path": "./firmware/s3v1.27/jc3248w535c/bootloader.bin",
           "offset": 0,
           "bytes": 15104,
           "sha256": "0905aa47a55e7668e68d8df847f1a604ba2332eb5ced4b3c4e5265b5d37e26c4"
         },
         {
           "name": "partition-table.bin",
-          "path": "./firmware/s3v1.26/jc3248w535c/partition-table.bin",
+          "path": "./firmware/s3v1.27/jc3248w535c/partition-table.bin",
           "offset": 32768,
           "bytes": 3072,
           "sha256": "6731888b421c3946dac16356659877021e0f46dbd1c55abafa17989eb7265387"
         },
         {
           "name": "ota_data_initial.bin",
-          "path": "./firmware/s3v1.26/jc3248w535c/ota_data_initial.bin",
+          "path": "./firmware/s3v1.27/jc3248w535c/ota_data_initial.bin",
           "offset": 57344,
           "bytes": 8192,
           "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
         },
         {
           "name": "oriel_s3.bin",
-          "path": "./firmware/s3v1.26/jc3248w535c/oriel_s3.bin",
+          "path": "./firmware/s3v1.27/jc3248w535c/oriel_s3.bin",
           "offset": 65536,
-          "bytes": 4877264,
-          "sha256": "c88cb8d09d8ced9ce7f04456d6dec29035dc3db5f27cd55bbc870db2f7ef6603"
+          "bytes": 4880704,
+          "sha256": "2f804847c374c972ee4f73d7f0abc9a1fdbf3ca86afcefc3d0475be0ae8d321e"
         }
       ],
-      "totalBytes": 4903632,
-      "applicationBytes": 4877264
+      "totalBytes": 4907072,
+      "applicationBytes": 4880704
     }
   ]
 }

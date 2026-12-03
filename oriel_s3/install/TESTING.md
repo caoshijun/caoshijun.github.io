@@ -1,4 +1,4 @@
-# Oriel S3 s3v1.26 手动烧录与检查
+# Oriel S3 s3v1.27 手动烧录与检查
 
 设备：ESP32-S3，16 MB Flash（QIO 80 MHz），8 MB Octal PSRAM。
 
@@ -27,7 +27,7 @@ python -m esptool --chip esp32s3 --port PORT --baud 921600 --before default_rese
 
 ## 检查清单
 
-- 开机串口第一行为 `firmware=s3v1.26`。
+- 开机串口第一行为 `firmware=s3v1.27`。
 - 首次启动的五点触摸校准；之后点按、长按、左右切换应用、上下翻页、顶部下拉快捷面板、底部上推菜单。
 - 亮度调节（JC3248W535C 串口有 `BACKLIGHT_PWM pin=1 hz=1220 bits=13`）。
 - 喇叭：提示音、闹钟、网络电台。

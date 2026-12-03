@@ -1,0 +1,29 @@
+{
+  "name": "Oriel S3 JC3248W535C",
+  "version": "s3v1.27",
+  "new_install_prompt_erase": true,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "../../firmware/s3v1.27/jc3248w535c/bootloader.bin",
+          "offset": 0
+        },
+        {
+          "path": "../../firmware/s3v1.27/jc3248w535c/partition-table.bin",
+          "offset": 32768
+        },
+        {
+          "path": "../../firmware/s3v1.27/jc3248w535c/ota_data_initial.bin",
+          "offset": 57344
+        },
+        {
+          "path": "../../firmware/s3v1.27/jc3248w535c/oriel_s3.bin",
+          "offset": 65536
+        }
+      ]
+    }
+  ]
+}

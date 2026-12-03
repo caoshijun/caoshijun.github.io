@@ -23,7 +23,7 @@
  "model.compatibility": "仅适用于 ESP32-S3、16 MB Flash、8 MB Octal PSRAM 的这两种接法。其他 ESP32-S3 屏幕板不一定兼容。",
  "model.wiring": "查看适用引脚与验证范围",
  "model.wiringText": "Goouuu：屏幕 SCK 18 · MOSI 8 · MISO 16 · DC 9 · CS 11 · RST 10 · 背光 17；触摸 SDA 6 · SCL 15 · RST 7 · INT 5；SD CS 4；PCM5102 BCK 38 · LRCK 39 · DIN 40；背面 RGB LED 48。JC3248W535C：QSPI CS 45 · CLK 47 · D0–D3 21/48/40/39；触摸 SDA 4 · SCL 8 · INT 3；背光 1；SD 10/11/12/13；功放 BCK 42 · LRCK 2 · DIN 41。",
- "model.validation": "s3v1.26 两个固件均已通过编译与发布包校验；JC3248W535C 已实机测试，Goouuu 版与已实测的 s3v1.16 相比只有改名和少量改动。",
+ "model.validation": "s3v1.27 两个固件均已通过编译与发布包校验；JC3248W535C 已实机测试，Goouuu 版与已实测的 s3v1.16 相比只有改名和少量改动。",
  "browser.checking": "检查浏览器…",
  "browser.unsupported": "此浏览器无法连接串口。请使用桌面版 Chrome / Edge 或 Android 上的 Chrome，或下载固件手动烧录。",
  "browser.insecure": "请通过 HTTPS 或 localhost 打开此页面。",
@@ -87,7 +87,7 @@
  "version.label": "固件版本",
  "version.latest": "最新",
  "version.oldNote": "旧版本：降级可能丢失部分设置，建议先在网页后台导出配置备份。",
- "release.summary": "<strong>s3v1.26 · 两种固件：Goouuu ESP32-S3 + ST7796，或 JC3248W535C。</strong>升级保留设置时不要勾选 Erase device。<a href=\"./TESTING.md\">查看烧录说明</a>。",
+ "release.summary": "<strong>s3v1.27 · 两种固件：Goouuu ESP32-S3 + ST7796，或 JC3248W535C。</strong>升级保留设置时不要勾选 Erase device。<a href=\"./TESTING.md\">查看烧录说明</a>。",
  "model.goouuu_st7796": "Goouuu ESP32-S3 开发板 + 3.5 寸 ST7796 SPI 屏幕模块（FT6336U 电容触摸），PCM5102 音频，背面 RGB LED。",
  "model.jc3248w535c": "Guition JC3248W535C 一体板：3.5 寸 AXS15231B QSPI 屏幕与电容触摸，板载功放与 SD 卡槽，USB-C 直连。"
 }

@@ -23,7 +23,7 @@
  "model.compatibility": "For these two ESP32-S3 boards with 16 MB flash and 8 MB octal PSRAM only. Other ESP32-S3 display boards are not necessarily compatible.",
  "model.wiring": "Pin connections and validation",
  "model.wiringText": "Goouuu: LCD SCK 18 · MOSI 8 · MISO 16 · DC 9 · CS 11 · RST 10 · backlight 17; touch SDA 6 · SCL 15 · RST 7 · INT 5; SD CS 4; PCM5102 BCK 38 · LRCK 39 · DIN 40; rear RGB LED 48. JC3248W535C: QSPI CS 45 · CLK 47 · D0–D3 21/48/40/39; touch SDA 4 · SCL 8 · INT 3; backlight 1; SD 10/11/12/13; amplifier BCK 42 · LRCK 2 · DIN 41.",
- "model.validation": "Both s3v1.26 builds compile and pass the package checks. The JC3248W535C build was tested on hardware; the Goouuu build differs from the hardware-tested s3v1.16 only by the rename and small changes.",
+ "model.validation": "Both s3v1.27 builds compile and pass the package checks. The JC3248W535C build was tested on hardware; the Goouuu build differs from the hardware-tested s3v1.16 only by the rename and small changes.",
  "browser.checking": "Checking browser…",
  "browser.unsupported": "This browser cannot reach a serial port. Use desktop Chrome / Edge or Chrome on Android, or download the firmware and flash it manually.",
  "browser.insecure": "Open this page over HTTPS or localhost.",
@@ -87,7 +87,7 @@
  "version.label": "Firmware version",
  "version.latest": "latest",
  "version.oldNote": "Older version: going back may lose some settings; export a configuration backup in the web page first.",
- "release.summary": "<strong>s3v1.26 · two builds: Goouuu ESP32-S3 + ST7796, or JC3248W535C.</strong> Leave Erase device unchecked to keep your settings when upgrading. <a href=\"./TESTING.md\">Flashing notes</a>.",
+ "release.summary": "<strong>s3v1.27 · two builds: Goouuu ESP32-S3 + ST7796, or JC3248W535C.</strong> Leave Erase device unchecked to keep your settings when upgrading. <a href=\"./TESTING.md\">Flashing notes</a>.",
  "model.goouuu_st7796": "Goouuu ESP32-S3 board + 3.5″ ST7796 SPI display module (FT6336U capacitive touch), PCM5102 audio, rear RGB LED.",
  "model.jc3248w535c": "Guition JC3248W535C: 3.5″ AXS15231B QSPI display with capacitive touch, on-board amplifier and SD slot, USB-C straight to the chip."
 }
