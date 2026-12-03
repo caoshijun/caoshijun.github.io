@@ -1,0 +1,57 @@
+{
+  "project": "Retro-Go",
+  "latest": "rg1.46-1",
+  "releases": [
+    {
+      "project": "Retro-Go",
+      "version": "rg1.46-1",
+      "date": "2026-12-02",
+      "chipFamily": "ESP32-S3",
+      "flashBytes": 16777216,
+      "width": 480,
+      "height": 320,
+      "variants": [
+        {
+          "id": "goouuu_st7796",
+          "board": "Goouuu ESP32-S3 N16R8",
+          "controller": "ST7796",
+          "label": "Goouuu S3 · ST7796",
+          "manifest": "./manifests/rg1.46-1/goouuu_st7796.json",
+          "download": "./downloads/Retro-Go-Goouuu-S3-ST7796-rg1.46-1.zip",
+          "build": "4ced120-dirty",
+          "idf": "v5.3.2",
+          "files": [
+            {
+              "name": "retro-go_goouuu-st7796.bin",
+              "path": "./firmware/rg1.46-1/goouuu_st7796/retro-go_goouuu-st7796.bin",
+              "offset": 0,
+              "bytes": 7078144,
+              "sha256": "52cfdf8e09e5b4f86dde21f1cb2b8e28c61575800fb804649dd55c64b8d4e2b4"
+            }
+          ],
+          "totalBytes": 7078144
+        },
+        {
+          "id": "jc3248w535c",
+          "board": "Guition JC3248W535C",
+          "controller": "AXS15231B",
+          "label": "JC3248W535C",
+          "manifest": "./manifests/rg1.46-1/jc3248w535c.json",
+          "download": "./downloads/Retro-Go-JC3248W535C-rg1.46-1.zip",
+          "build": "4ced120-dirty",
+          "idf": "v5.3.2",
+          "files": [
+            {
+              "name": "retro-go_jc3248w535c.bin",
+              "path": "./firmware/rg1.46-1/jc3248w535c/retro-go_jc3248w535c.bin",
+              "offset": 0,
+              "bytes": 7012608,
+              "sha256": "ed9ce7d347c8994fdee878ee593d5f76cb9ed13deb5e0f721983e535c6c51f3b"
+            }
+          ],
+          "totalBytes": 7012608
+        }
+      ]
+    }
+  ]
+}

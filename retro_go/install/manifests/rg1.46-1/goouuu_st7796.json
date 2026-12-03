@@ -1,0 +1,17 @@
+{
+  "name": "Retro-Go Goouuu S3 · ST7796",
+  "version": "rg1.46-1",
+  "new_install_prompt_erase": true,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "../../firmware/rg1.46-1/goouuu_st7796/retro-go_goouuu-st7796.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

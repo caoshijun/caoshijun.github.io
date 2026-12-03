@@ -1,0 +1,17 @@
+{
+  "name": "Retro-Go JC3248W535C",
+  "version": "rg1.46-1",
+  "new_install_prompt_erase": true,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "../../firmware/rg1.46-1/jc3248w535c/retro-go_jc3248w535c.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
