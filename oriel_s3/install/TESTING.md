@@ -1,4 +1,4 @@
-# Oriel S3 s3v1.25 手动烧录与检查
+# Oriel S3 s3v1.26 手动烧录与检查
 
 设备：ESP32-S3，16 MB Flash（QIO 80 MHz），8 MB Octal PSRAM。
 
@@ -23,11 +23,11 @@ python -m esptool --chip esp32s3 --port PORT --baud 921600 --before default_rese
 
 保留设置（NVS：Wi-Fi、显示、触摸校准）时不要 erase_flash。`ota_data_initial.bin` 让设备从第一个程序区启动。
 
-已经运行 Oriel S3（或原 CWBSM3S）的设备，也可以在设备网页「系统 → 设备维护 → 固件升级」只上传 `oriel_s3.bin`。从 s3v1.25 起，设备会拒绝另一块板的固件。
+已经运行 Oriel S3的设备，也可以在设备网页「系统 → 设备维护 → 固件升级」只上传 `oriel_s3.bin`。从 s3v1.25 起，设备会拒绝另一块板的固件。
 
 ## 检查清单
 
-- 开机串口第一行为 `firmware=s3v1.25`。
+- 开机串口第一行为 `firmware=s3v1.26`。
 - 首次启动的五点触摸校准；之后点按、长按、左右切换应用、上下翻页、顶部下拉快捷面板、底部上推菜单。
 - 亮度调节（JC3248W535C 串口有 `BACKLIGHT_PWM pin=1 hz=1220 bits=13`）。
 - 喇叭：提示音、闹钟、网络电台。

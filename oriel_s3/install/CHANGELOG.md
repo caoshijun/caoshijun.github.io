@@ -1,8 +1,17 @@
 # 更新日志
 
-本文件记录 Oriel S3（原 CWBSM / CWBSM3S）固件各版本的变化，最新的在最前面。固件版本号见 `src/main.cpp` 中的 `FIRMWARE_VERSION`。
+本文件记录 Oriel S3 固件各版本的变化，最新的在最前面。固件版本号见 `src/main.cpp` 中的 `FIRMWARE_VERSION`。
 
-## Oriel S3（2026-12-01 起，原 CWBSM3S）
+## Oriel S3
+
+s3v1.26（2026-12-02）
+- 彻底去掉旧名 CWBSM，不再兼容旧数据（建议整片擦除后重新安装：tools/flash_full.sh --erase）：
+  - MFA：NVS 命名空间 `cwbsm-mfa` → `oriel-mfa`，管理密钥标签 → `Oriel MFA management v1`（固件、网页与自检向量同步更新）。旧 MFA 账户不再读取，需重新设置。
+  - 备份：格式 `oriel-config` / `oriel-radio-backup`，SD 卡文件 `/oriel-config.json`、`/oriel-radio.json`，网页导出文件名 `oriel-config.json`。旧的 cwbsm 备份文件不能再导入。
+  - USB 串口协议前缀 `CWBSM ` → `ORIEL `；网页屏幕帧头 `CWB1` → `ORL1`；网页全局对象 `OrielUSB`、`OrielScreen`；浏览器存储键 `oriel-language`、`oriel-device` 等。
+  - 工具与站点：发布包 `Oriel-<版本>-*.zip`，GitHub Pages 目录 `/Oriel/`，CYD 安装页、USB 配网页、公共控制页的名称与文字；bringup 工程 `oriel_s3_bringup`；测试脚本 `tests/device_oriel_check.py`（原 device_cwbsm_check.py）及测试中的临时文件名。
+  - 文档、README、注释（含 lib/CydAudio 中的修改标记）中的旧名。NVS 命名空间 `cyd`、库名 CydAudio、板型名 cyd_* 与 CWBSM 无关，保留。
+  - 本更新日志中 s3v1.25 及更早的条目保留原文作为历史记录。
 
 s3v1.25（2026-12-01）
 - 网页固件升级不再接受另一块板的固件：编译时把板型（goouuu_st7796 / jc3248w535c）写进固件的 app 描述（PROJECT_VER），上传时与正在运行的固件比对，不一致返回“这个固件是为另一块板编译的”。原来只检查是不是 ESP32-S3 固件，两块 S3 板的固件可以互相刷进去，屏幕会因驱动不对而黑屏（只能再通过网页或 USB 刷回）。从 s3v1.25 起生效；运行更早固件的板子仍不检查。

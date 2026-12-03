@@ -1,4 +1,4 @@
-# Oriel S3 s3v1.25 Web Installer
+# Oriel S3 s3v1.26 Web Installer
 
 浏览器烧录页，适用于两块 ESP32-S3 设备：Goouuu ESP32-S3 + 3.5 寸 ST7796 模块，以及 Guition JC3248W535C。
 
