@@ -344,6 +344,10 @@
   "backup.confirm": "¿Reiniciar y sustituir estos ajustes?",
   "backup.display": "Pantalla e interfaz",
   "backup.tracker": "Tiempo y mercados",
+  "backup.alarms": "Alarmas y pomodoro",
+  "backup.calendar": "Eventos, aniversarios y recordatorios",
+  "backup.feeds": "Calendarios suscritos",
+  "backup.air": "Calidad del aire",
   "footer.config": "Barra de estado",
   "footer.restore": "Restaurar valores",
   "footer.landscape": "Horizontal",
@@ -1038,6 +1042,7 @@
   "update.changelog": "Novedades",
   "update.dismiss": "Ignorar esta versión",
   "update.usbOnly": "Se actualiza desde un ordenador por USB en el instalador web (el dispositivo no tiene espacio para actualizar por red). Deja Erase device sin marcar para conservar los ajustes.",
+  "about.v335": "Las copias de configuración incluyen ahora eventos, aniversarios, calendarios suscritos y calidad del aire, y las copias grandes vuelven a importarse desde la web; el sitio abre con el manual en 7 idiomas.",
   "about.v334": "Las estadísticas incluyen ahora el idioma de la interfaz (dispositivos) y el del instalador (grabaciones); la web ya no muestra «Nueva versión» cuando el firmware está al día.",
   "about.v333": "Comprobación de actualizaciones (semanal, en el menú y la web, desactivable); el instalador conserva versiones anteriores para grabarlas a mano."
 }

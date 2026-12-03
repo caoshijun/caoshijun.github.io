@@ -1,16 +1,16 @@
 {
   "project": "Oriel",
-  "version": "v3.3.4",
-  "date": "2026-11-30",
+  "version": "v3.3.5",
+  "date": "2026-12-03",
   "url": "https://caoshijun.github.io/oriel/install/",
   "changelog": "https://caoshijun.github.io/oriel/install/CHANGELOG.md",
   "notes": {
-    "de": "Statistik enthält jetzt die Anzeigesprache (Geräte) und die Sprache der Installer-Seite (Flashvorgänge); die Webseite meldet keine „Neue Version“ mehr, wenn die Firmware aktuell ist.",
-    "en": "Statistics now include the display language (devices) and the installer page language (flashes); the web page no longer shows “New version” when the firmware is up to date.",
-    "es": "Las estadísticas incluyen ahora el idioma de la interfaz (dispositivos) y el del instalador (grabaciones); la web ya no muestra «Nueva versión» cuando el firmware está al día.",
-    "fr": "Les statistiques incluent désormais la langue de l’interface (appareils) et celle de l’installateur (flashages) ; la page web n’affiche plus « Nouvelle version » quand le firmware est à jour.",
-    "ja": "統計に表示言語（デバイス）と書き込みページの言語（書き込み）を追加。最新版でも Web に「新しいバージョン」が出る不具合を修正。",
-    "ko": "통계에 표시 언어(기기)와 설치 페이지 언어(플래시)를 추가했습니다. 최신 펌웨어인데도 웹에 ‘새 버전’이 표시되던 문제를 고쳤습니다.",
-    "zh": "设备统计增加界面语言，刷机统计增加刷机页语言；修复网页后台在已是最新版时仍显示「发现新版本」。"
+    "de": "Konfigurationssicherungen enthalten jetzt Termine, Jahrestage, abonnierte Kalender und Luftqualität, große Sicherungen lassen sich wieder über die Webseite importieren; die Website beginnt mit der Anleitung in 7 Sprachen.",
+    "en": "Configuration backups now include calendar events, anniversaries, subscribed calendars and air quality settings, and large backups import from the web page again; the website opens with the user guide in 7 languages.",
+    "es": "Las copias de configuración incluyen ahora eventos, aniversarios, calendarios suscritos y calidad del aire, y las copias grandes vuelven a importarse desde la web; el sitio abre con el manual en 7 idiomas.",
+    "fr": "Les sauvegardes incluent désormais événements, anniversaires, calendriers abonnés et qualité de l’air ; les grosses sauvegardes s’importent à nouveau ; le site s’ouvre sur le mode d’emploi en 7 langues.",
+    "ja": "設定のバックアップに予定・記念日・購読カレンダー・空気質の設定を追加し、大きな設定も Web から読み込めるように修正。サイトのトップを 7 言語の取扱説明書に変更。",
+    "ko": "설정 백업에 일정, 기념일, 구독 캘린더, 대기질 설정을 추가하고 큰 설정도 웹에서 다시 가져올 수 있게 했습니다. 사이트 첫 화면을 7개 언어 사용 설명서로 바꿨습니다.",
+    "zh": "配置备份补全日程、纪念日、订阅日历和空气质量设置，网页导入大配置不再失败；网站首页改为 7 种语言的使用说明。"
   }
 }

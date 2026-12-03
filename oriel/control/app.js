@@ -460,7 +460,7 @@ function setupSystemTabs(){const system=$('system'),tabs=document.createElement(
  const themeCard=document.createElement('div');themeCard.className='card';themeCard.innerHTML='<form id="themeForm"><h2 data-i18n="theme.title"></h2><label for="themeManual" data-i18n="theme.manual"></label><select id="themeManual"></select><div id="themeSample">12:34:56</div><label for="themeMode" data-i18n="theme.auto"></label><select id="themeMode"><option value="0" data-i18n="theme.off"></option><option value="1" data-i18n="theme.daily"></option><option value="2" data-i18n="theme.hourly"></option></select><p class="hint" data-i18n="theme.zone"></p><div id="themeRows"></div><button id="themeAdd" type="button" class="secondary">＋</button></form>';
  const backup=document.createElement('div');
  backup.className='card';
- backup.innerHTML='<h2 data-i18n="backup.title"></h2><p><a href="/api/config/export" download data-i18n="backup.export"></a></p><label for="backupFile" data-i18n="backup.import"></label><input id="backupFile" type="file" accept=".json,application/json">';
+ backup.innerHTML='<h2 data-i18n="backup.title"></h2><p><button type="button" class="secondary" id="configExport" data-i18n="backup.export"></button></p><label for="backupFile" data-i18n="backup.import"></label><input id="backupFile" type="file" accept=".json,application/json">';
  // The same backups on the SD card (/oriel-config.json, /oriel-radio.json): written and read by the device itself.
  backup.insertAdjacentHTML('beforeend','<h3 data-i18n="sdbackup.title"></h3><p class="hint" data-i18n="sdbackup.hint"></p><p class="hint" id="sdBackupStatus"></p><label for="sdBackupWhat" data-i18n="sdbackup.what"></label><select id="sdBackupWhat"><option value="all" data-i18n="sdbackup.all"></option><option value="config" data-i18n="sdbackup.config"></option><option value="radio" data-i18n="sdbackup.radio"></option></select><div class="button-row"><button type="button" class="secondary" id="sdExport" data-i18n="sdbackup.export"></button><button type="button" class="secondary" id="sdImport" data-i18n="sdbackup.import"></button></div>');
  {const status=backup.querySelector('#sdBackupStatus'),what=backup.querySelector('#sdBackupWhat'),buttons=[backup.querySelector('#sdExport'),backup.querySelector('#sdImport')];
@@ -472,14 +472,21 @@ function setupSystemTabs(){const system=$('system'),tabs=document.createElement(
    let message=t('sdbackup.importedRadio').replace('{c}',r.categories).replace('{n}',r.stations);if(r.skipped)message+=' '+t('radio.restoreSkipped').replace('{n}',r.skipped);toast(message);
    if(typeof radioRefresh==='function'){radioKey='';await radioRefresh();if(typeof radioLoadList==='function'){radioList=radioCats()[0]?.id??0;await radioLoadList(true);}}});};
   refresh();}
+ // Export through fetch: it carries the MFA unlock and works from the public page (cross-origin).
+ backup.querySelector('#configExport').onclick=async event=>{const button=event.target;button.disabled=true;
+  try{const r=await fetch('/api/config/export',{headers:mfaSessionHeader(),cache:'no-store'});
+   if(!r.ok){let message='HTTP '+r.status;try{message=(await r.json()).error||message;}catch{}throw Error(localError(message));}
+   const url=URL.createObjectURL(await r.blob()),link=document.createElement('a');
+   link.href=url;link.download='oriel-config.json';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }catch(e){toast(e.message,true);}finally{button.disabled=false;}};
  backup.querySelector('input').onchange=async event=>{
   const input=event.target, file=input.files[0];
   if(!file)return;
   input.disabled=true;
   try {
-   if(file.size>16384)throw Error(t('backup.invalid'));
+   if(file.size>32768)throw Error(t('backup.invalid'));
    const config=JSON.parse(await file.text());
-   const sections=['display','tracker'].filter(key=>config?.[key] && typeof config[key]==='object'&&!Array.isArray(config[key]));
+   const sections=['display','tracker','alarms','calendar','feeds','air'].filter(key=>config?.[key] && typeof config[key]==='object'&&!Array.isArray(config[key]));
    if(config?.format!=='oriel-config'||config.schema!==1||!sections.length)throw Error(t('backup.invalid'));
    if(!confirm(t('backup.confirm')+' '+sections.map(key=>t('backup.'+key)).join(', ')))return;
    await api('/api/config/import',config);

@@ -344,6 +344,10 @@
   "backup.confirm": "Redémarrer et remplacer ces réglages ?",
   "backup.display": "Écran et interface",
   "backup.tracker": "Météo et marchés",
+  "backup.alarms": "Alarmes et pomodoro",
+  "backup.calendar": "Événements, anniversaires et rappels",
+  "backup.feeds": "Calendriers abonnés",
+  "backup.air": "Qualité de l’air",
   "footer.config": "Barre d’état",
   "footer.restore": "Rétablir les valeurs",
   "footer.landscape": "Paysage",
@@ -1038,6 +1042,7 @@
   "update.changelog": "Nouveautés",
   "update.dismiss": "Ignorer cette version",
   "update.usbOnly": "La mise à jour se fait depuis un ordinateur par USB dans l’installateur web (pas de place pour une mise à jour réseau). Laissez Erase device décoché pour garder les réglages.",
+  "about.v335": "Les sauvegardes incluent désormais événements, anniversaires, calendriers abonnés et qualité de l’air ; les grosses sauvegardes s’importent à nouveau ; le site s’ouvre sur le mode d’emploi en 7 langues.",
   "about.v334": "Les statistiques incluent désormais la langue de l’interface (appareils) et celle de l’installateur (flashages) ; la page web n’affiche plus « Nouvelle version » quand le firmware est à jour.",
   "about.v333": "Vérification des mises à jour (hebdomadaire, dans le menu et la page web, désactivable) ; l’installateur garde les versions précédentes pour un flashage manuel."
 }

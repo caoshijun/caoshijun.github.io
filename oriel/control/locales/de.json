@@ -344,6 +344,10 @@
   "backup.confirm": "Neustarten und diese Einstellungen ersetzen?",
   "backup.display": "Anzeige und Oberfläche",
   "backup.tracker": "Wetter und Märkte",
+  "backup.alarms": "Wecker und Pomodoro",
+  "backup.calendar": "Termine, Jahrestage und Erinnerungen",
+  "backup.feeds": "Abonnierte Kalender",
+  "backup.air": "Luftqualität",
   "footer.config": "Statusleiste",
   "footer.restore": "Standard wiederherstellen",
   "footer.landscape": "Querformat",
@@ -1038,6 +1042,7 @@
   "update.changelog": "Neuerungen",
   "update.dismiss": "Diese Version ignorieren",
   "update.usbOnly": "Aktualisiert wird vom Computer per USB im Web-Installer (für Updates über das Netz fehlt der Speicher). Erase device nicht ankreuzen, um die Einstellungen zu behalten.",
+  "about.v335": "Konfigurationssicherungen enthalten jetzt Termine, Jahrestage, abonnierte Kalender und Luftqualität, große Sicherungen lassen sich wieder über die Webseite importieren; die Website beginnt mit der Anleitung in 7 Sprachen.",
   "about.v334": "Statistik enthält jetzt die Anzeigesprache (Geräte) und die Sprache der Installer-Seite (Flashvorgänge); die Webseite meldet keine „Neue Version“ mehr, wenn die Firmware aktuell ist.",
   "about.v333": "Update-Prüfung (wöchentlich, im Menü und auf der Webseite angezeigt, abschaltbar); der Installer behält frühere Versionen zum manuellen Flashen."
 }

@@ -344,6 +344,10 @@
   "backup.confirm": "Restart and replace these settings?",
   "backup.display": "Display and interface",
   "backup.tracker": "Weather and markets",
+  "backup.alarms": "Alarms and pomodoro",
+  "backup.calendar": "Events, anniversaries and reminders",
+  "backup.feeds": "Subscribed calendars",
+  "backup.air": "Air quality settings",
   "footer.config": "Status bar",
   "footer.restore": "Restore defaults",
   "footer.landscape": "Landscape",
@@ -1038,6 +1042,7 @@
   "update.changelog": "What’s new",
   "update.dismiss": "Ignore this version",
   "update.usbOnly": "Updating is done from a computer over USB in the web installer (the device has no room for over-the-air updates). Leave Erase device unticked to keep the settings.",
+  "about.v335": "Configuration backups now include calendar events, anniversaries, subscribed calendars and air quality settings, and large backups import from the web page again; the website opens with the user guide in 7 languages.",
   "about.v334": "Statistics now include the display language (devices) and the installer page language (flashes); the web page no longer shows “New version” when the firmware is up to date.",
   "about.v333": "Update check (weekly, shown in the menu and the web page, can be turned off); the installer keeps earlier releases so an older firmware can be flashed by hand."
 }

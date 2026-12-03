@@ -26,7 +26,7 @@
  "model.compatibility": "Para el perfil ESP32 clásico, 4 MB, 320×240 y XPT2046 del proyecto. Comprueba el cableado de la placa.",
  "model.wiring": "Conexiones y validación",
  "model.wiringText": "LCD CLK14 · MOSI13 · DC2 · CS15 · BL21. Táctil CLK25 · MOSI32 · MISO39 · CS33 · IRQ36.",
- "model.validation": "Los cuatro firmwares v3.3.4 compilan y pasan las comprobaciones; CYD · ILI9341 y E32R28T · ST7789 se probaron en hardware. No sirve para ESP32-S3 / C3 ni otras resoluciones.",
+ "model.validation": "Los cuatro firmwares v3.3.5 compilan y pasan las comprobaciones; CYD · ILI9341 y E32R28T · ST7789 se probaron en hardware. No sirve para ESP32-S3 / C3 ni otras resoluciones.",
  "browser.checking": "Comprobando navegador…",
  "browser.unsupported": "Este navegador no puede usar el puerto serie. Usa Chrome / Edge en el ordenador o Chrome en Android, o descarga el firmware.",
  "browser.insecure": "Abre esta página mediante HTTPS o localhost.",
@@ -95,5 +95,5 @@
  "version.label": "Versión del firmware",
  "version.latest": "más reciente",
  "version.oldNote": "Versión anterior: volver atrás puede perder ajustes; exporta antes una copia de la configuración en la web. El dispositivo avisará luego de la versión nueva.",
- "release.summary": "<strong>v3.3.4 · cuatro firmwares: elige según la placa (CYD / E32R28T) y la pantalla (ILI9341 / ST7789).</strong> Al actualizar desde la v3.2 o posterior conservando los ajustes, deja sin marcar «Erase device». <a href=\"./TESTING.md\">Notas de grabación y lista de pruebas</a>."
+ "release.summary": "<strong>v3.3.5 · cuatro firmwares: elige según la placa (CYD / E32R28T) y la pantalla (ILI9341 / ST7789).</strong> Al actualizar desde la v3.2 o posterior conservando los ajustes, deja sin marcar «Erase device». <a href=\"./TESTING.md\">Notas de grabación y lista de pruebas</a>."
 }

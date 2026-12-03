@@ -1,7 +1,7 @@
 {
   "project": "Oriel",
-  "version": "v3.3.4",
-  "date": "2026-11-30",
+  "version": "v3.3.5",
+  "date": "2026-12-03",
   "chipFamily": "ESP32",
   "flashBytes": 4194304,
   "width": 320,
@@ -15,40 +15,40 @@
       "label": "CYD \u00b7 ILI9341",
       "spiMHz": 40,
       "inverted": false,
-      "manifest": "./manifests/v3.3.4/cyd_ili9341.json",
-      "download": "./downloads/Oriel-CYD-ILI9341-v3.3.4.zip",
+      "manifest": "./manifests/v3.3.5/cyd_ili9341.json",
+      "download": "./downloads/Oriel-CYD-ILI9341-v3.3.5.zip",
       "files": [
         {
           "name": "bootloader.bin",
-          "path": "./firmware/v3.3.4/cyd_ili9341/bootloader.bin",
+          "path": "./firmware/v3.3.5/cyd_ili9341/bootloader.bin",
           "offset": 4096,
           "bytes": 17536,
           "sha256": "eb0806f0bce29529a3108c352c6b615c4d201bcd987eaea3c4f65a5e32b17d9a"
         },
         {
           "name": "partitions.bin",
-          "path": "./firmware/v3.3.4/cyd_ili9341/partitions.bin",
+          "path": "./firmware/v3.3.5/cyd_ili9341/partitions.bin",
           "offset": 32768,
           "bytes": 3072,
           "sha256": "0a8d1d639f18bf01f729aff519ad9007e51c3d4ac1d0ce7c8dfaee4e4a59400c"
         },
         {
           "name": "boot_app0.bin",
-          "path": "./firmware/v3.3.4/cyd_ili9341/boot_app0.bin",
+          "path": "./firmware/v3.3.5/cyd_ili9341/boot_app0.bin",
           "offset": 57344,
           "bytes": 8192,
           "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
         },
         {
           "name": "firmware.bin",
-          "path": "./firmware/v3.3.4/cyd_ili9341/firmware.bin",
+          "path": "./firmware/v3.3.5/cyd_ili9341/firmware.bin",
           "offset": 65536,
-          "bytes": 3876048,
-          "sha256": "72bea9f972c16450d51ae7826ab6d80f95fee12463fddcbf934332a86483185e"
+          "bytes": 3881488,
+          "sha256": "e26d290350d9e4723a4158e8b5305fe68bfe31725b8d3b509da911537904dee2"
         }
       ],
-      "totalBytes": 3904848,
-      "applicationBytes": 3876048
+      "totalBytes": 3910288,
+      "applicationBytes": 3881488
     },
     {
       "id": "cyd_st7789",
@@ -57,40 +57,40 @@
       "label": "CYD \u00b7 ST7789",
       "spiMHz": 40,
       "inverted": false,
-      "manifest": "./manifests/v3.3.4/cyd_st7789.json",
-      "download": "./downloads/Oriel-CYD-ST7789-v3.3.4.zip",
+      "manifest": "./manifests/v3.3.5/cyd_st7789.json",
+      "download": "./downloads/Oriel-CYD-ST7789-v3.3.5.zip",
       "files": [
         {
           "name": "bootloader.bin",
-          "path": "./firmware/v3.3.4/cyd_st7789/bootloader.bin",
+          "path": "./firmware/v3.3.5/cyd_st7789/bootloader.bin",
           "offset": 4096,
           "bytes": 17536,
           "sha256": "eb0806f0bce29529a3108c352c6b615c4d201bcd987eaea3c4f65a5e32b17d9a"
         },
         {
           "name": "partitions.bin",
-          "path": "./firmware/v3.3.4/cyd_st7789/partitions.bin",
+          "path": "./firmware/v3.3.5/cyd_st7789/partitions.bin",
           "offset": 32768,
           "bytes": 3072,
           "sha256": "0a8d1d639f18bf01f729aff519ad9007e51c3d4ac1d0ce7c8dfaee4e4a59400c"
         },
         {
           "name": "boot_app0.bin",
-          "path": "./firmware/v3.3.4/cyd_st7789/boot_app0.bin",
+          "path": "./firmware/v3.3.5/cyd_st7789/boot_app0.bin",
           "offset": 57344,
           "bytes": 8192,
           "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
         },
         {
           "name": "firmware.bin",
-          "path": "./firmware/v3.3.4/cyd_st7789/firmware.bin",
+          "path": "./firmware/v3.3.5/cyd_st7789/firmware.bin",
           "offset": 65536,
-          "bytes": 3875568,
-          "sha256": "15fe37602c4f7ea0cc8bac9d645825b15e0cc1cad37e9739a5f0abc5b176ec29"
+          "bytes": 3881008,
+          "sha256": "e4623eef784a9ca7e595fee40ca3225e9d62ca2c0aabea25f7c6da50a4b50324"
         }
       ],
-      "totalBytes": 3904368,
-      "applicationBytes": 3875568
+      "totalBytes": 3909808,
+      "applicationBytes": 3881008
     },
     {
       "id": "e32r28t_ili9341",
@@ -99,40 +99,40 @@
       "label": "E32R28T \u00b7 ILI9341",
       "spiMHz": 40,
       "inverted": false,
-      "manifest": "./manifests/v3.3.4/e32r28t_ili9341.json",
-      "download": "./downloads/Oriel-E32R28T-ILI9341-v3.3.4.zip",
+      "manifest": "./manifests/v3.3.5/e32r28t_ili9341.json",
+      "download": "./downloads/Oriel-E32R28T-ILI9341-v3.3.5.zip",
       "files": [
         {
           "name": "bootloader.bin",
-          "path": "./firmware/v3.3.4/e32r28t_ili9341/bootloader.bin",
+          "path": "./firmware/v3.3.5/e32r28t_ili9341/bootloader.bin",
           "offset": 4096,
           "bytes": 17536,
           "sha256": "eb0806f0bce29529a3108c352c6b615c4d201bcd987eaea3c4f65a5e32b17d9a"
         },
         {
           "name": "partitions.bin",
-          "path": "./firmware/v3.3.4/e32r28t_ili9341/partitions.bin",
+          "path": "./firmware/v3.3.5/e32r28t_ili9341/partitions.bin",
           "offset": 32768,
           "bytes": 3072,
           "sha256": "0a8d1d639f18bf01f729aff519ad9007e51c3d4ac1d0ce7c8dfaee4e4a59400c"
         },
         {
           "name": "boot_app0.bin",
-          "path": "./firmware/v3.3.4/e32r28t_ili9341/boot_app0.bin",
+          "path": "./firmware/v3.3.5/e32r28t_ili9341/boot_app0.bin",
           "offset": 57344,
           "bytes": 8192,
           "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
         },
         {
           "name": "firmware.bin",
-          "path": "./firmware/v3.3.4/e32r28t_ili9341/firmware.bin",
+          "path": "./firmware/v3.3.5/e32r28t_ili9341/firmware.bin",
           "offset": 65536,
-          "bytes": 3871216,
-          "sha256": "ab425e899ce83bde9e14f217d2c7c13a876be54b6bb98715ab100d8dc78277d7"
+          "bytes": 3876640,
+          "sha256": "e0c0507576b6d22d9510bdae67a9985d27a931abefef3ae81bfd3b5cebfab794"
         }
       ],
-      "totalBytes": 3900016,
-      "applicationBytes": 3871216
+      "totalBytes": 3905440,
+      "applicationBytes": 3876640
     },
     {
       "id": "e32r28t_st7789",
@@ -141,40 +141,40 @@
       "label": "E32R28T \u00b7 ST7789",
       "spiMHz": 40,
       "inverted": false,
-      "manifest": "./manifests/v3.3.4/e32r28t_st7789.json",
-      "download": "./downloads/Oriel-E32R28T-ST7789-v3.3.4.zip",
+      "manifest": "./manifests/v3.3.5/e32r28t_st7789.json",
+      "download": "./downloads/Oriel-E32R28T-ST7789-v3.3.5.zip",
       "files": [
         {
           "name": "bootloader.bin",
-          "path": "./firmware/v3.3.4/e32r28t_st7789/bootloader.bin",
+          "path": "./firmware/v3.3.5/e32r28t_st7789/bootloader.bin",
           "offset": 4096,
           "bytes": 17536,
           "sha256": "eb0806f0bce29529a3108c352c6b615c4d201bcd987eaea3c4f65a5e32b17d9a"
         },
         {
           "name": "partitions.bin",
-          "path": "./firmware/v3.3.4/e32r28t_st7789/partitions.bin",
+          "path": "./firmware/v3.3.5/e32r28t_st7789/partitions.bin",
           "offset": 32768,
           "bytes": 3072,
           "sha256": "0a8d1d639f18bf01f729aff519ad9007e51c3d4ac1d0ce7c8dfaee4e4a59400c"
         },
         {
           "name": "boot_app0.bin",
-          "path": "./firmware/v3.3.4/e32r28t_st7789/boot_app0.bin",
+          "path": "./firmware/v3.3.5/e32r28t_st7789/boot_app0.bin",
           "offset": 57344,
           "bytes": 8192,
           "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
         },
         {
           "name": "firmware.bin",
-          "path": "./firmware/v3.3.4/e32r28t_st7789/firmware.bin",
+          "path": "./firmware/v3.3.5/e32r28t_st7789/firmware.bin",
           "offset": 65536,
-          "bytes": 3870784,
-          "sha256": "5680a2953f67b83af21e7e5b77813239cadebaf347c69c290c6f178e33da7a21"
+          "bytes": 3876176,
+          "sha256": "d0c7d23b76174565e5da5af4ff6bd6b186491942569e9c0a4cf04f2fef1dff63"
         }
       ],
-      "totalBytes": 3899584,
-      "applicationBytes": 3870784
+      "totalBytes": 3904976,
+      "applicationBytes": 3876176
     }
   ]
 }

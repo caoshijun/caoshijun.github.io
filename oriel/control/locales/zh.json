@@ -344,6 +344,10 @@
   "backup.confirm": "重启并覆盖以下设置？",
   "backup.display": "显示和界面",
   "backup.tracker": "天气和行情",
+  "backup.alarms": "闹钟和番茄钟",
+  "backup.calendar": "日程、纪念日和提醒",
+  "backup.feeds": "订阅的日历",
+  "backup.air": "空气质量设置",
   "footer.config": "状态栏",
   "footer.restore": "恢复默认",
   "footer.landscape": "横屏",
@@ -1038,6 +1042,7 @@
   "update.changelog": "更新说明",
   "update.dismiss": "忽略此版本",
   "update.usbOnly": "升级需要用电脑通过 USB 在刷机页完成（设备存储空间不支持联网升级）。保留数据升级时不要勾选 Erase device。",
+  "about.v335": "配置备份补全日程、纪念日、订阅日历和空气质量设置，网页导入大配置不再失败；网站首页改为 7 种语言的使用说明。",
   "about.v334": "设备统计增加界面语言，刷机统计增加刷机页语言；修复网页后台在已是最新版时仍显示「发现新版本」。",
   "about.v333": "版本检测（每周检查新版本，菜单与网页提示，可关闭）；刷机页保留历史版本，可选择旧固件手动刷入。"
 }

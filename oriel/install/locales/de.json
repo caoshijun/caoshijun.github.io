@@ -26,7 +26,7 @@
  "model.compatibility": "Für das klassische ESP32-Profil mit 4 MB, 320×240 und XPT2046 dieses Projekts. Die Platinenverdrahtung prüfen.",
  "model.wiring": "Anschlüsse und Prüfung",
  "model.wiringText": "LCD CLK14 · MOSI13 · DC2 · CS15 · BL21. Touch CLK25 · MOSI32 · MISO39 · CS33 · IRQ36.",
- "model.validation": "Alle vier v3.3.4-Firmwares sind kompiliert und geprüft; CYD · ILI9341 und E32R28T · ST7789 wurden auf Hardware getestet. Nicht für ESP32-S3 / C3 oder andere Auflösungen.",
+ "model.validation": "Alle vier v3.3.5-Firmwares sind kompiliert und geprüft; CYD · ILI9341 und E32R28T · ST7789 wurden auf Hardware getestet. Nicht für ESP32-S3 / C3 oder andere Auflösungen.",
  "browser.checking": "Browser wird geprüft…",
  "browser.unsupported": "Dieser Browser kann keine serielle Schnittstelle nutzen. Verwende Chrome / Edge am Computer oder Chrome unter Android, oder lade die Firmware herunter.",
  "browser.insecure": "Diese Seite über HTTPS oder localhost öffnen.",
@@ -95,5 +95,5 @@
  "version.label": "Firmware-Version",
  "version.latest": "neueste",
  "version.oldNote": "Ältere Version: Ein Downgrade kann Einstellungen verlieren; vorher auf der Webseite eine Sicherung exportieren. Das Gerät meldet danach die neuere Version.",
- "release.summary": "<strong>v3.3.4 · vier Firmware-Varianten: nach Board (CYD / E32R28T) und Display (ILI9341 / ST7789) wählen.</strong> Beim Update ab v3.2 mit Beibehaltung der Einstellungen „Erase device“ nicht aktivieren. <a href=\"./TESTING.md\">Hinweise zum Flashen und Testliste</a>."
+ "release.summary": "<strong>v3.3.5 · vier Firmware-Varianten: nach Board (CYD / E32R28T) und Display (ILI9341 / ST7789) wählen.</strong> Beim Update ab v3.2 mit Beibehaltung der Einstellungen „Erase device“ nicht aktivieren. <a href=\"./TESTING.md\">Hinweise zum Flashen und Testliste</a>."
 }
