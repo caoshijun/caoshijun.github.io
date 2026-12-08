@@ -4,6 +4,9 @@
 
 ## Oriel S3
 
+s3v1.28（2026-12-07）
+- 修复订阅日历（以及天气、行情等 HTTPS 请求）反复报“设备内存暂时不足 (Low memory 53K/32K)”。请求前的内存检查沿用 CYD 的标准：内部 RAM 至少 65 KB 空闲。但 S3 上 TLS 握手（mbedTLS）和 Wi-Fi/lwIP 缓冲本来就从 PSRAM 分配，内部 RAM 空闲时也只有约 67 KB，电台或网页一开就低于 65 KB，于是 PSRAM 还有几 MB 也被拒绝。现在 S3 只要求内部 RAM 空闲 ≥ 24 KB、最大块 ≥ 8 KB，HTTPS 另要求 PSRAM 空闲 ≥ 65 KB、最大块 ≥ 24 KB；CYD 不变。真的不足时，提示里同时列出 PSRAM（`Low memory 内部空闲/最大块 psram 空闲/最大块`）。
+
 s3v1.27（2026-12-02）
 - 配置备份补全（格式 schema 2）：导出与 SD 卡备份 /oriel-config.json 新增
   - `calendar`：日程、纪念日及其提醒，农历显示、每周起始日、翻页时间；
