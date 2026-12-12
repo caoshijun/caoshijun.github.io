@@ -1,16 +1,16 @@
 {
   "project": "Oriel",
-  "version": "v3.3.5",
-  "date": "2026-12-03",
+  "version": "v3.3.6",
+  "date": "2026-12-12",
   "url": "https://caoshijun.github.io/oriel/install/",
   "changelog": "https://caoshijun.github.io/oriel/install/CHANGELOG.md",
   "notes": {
-    "de": "Konfigurationssicherungen enthalten jetzt Termine, Jahrestage, abonnierte Kalender und Luftqualität, große Sicherungen lassen sich wieder über die Webseite importieren; die Website beginnt mit der Anleitung in 7 Sprachen.",
-    "en": "Configuration backups now include calendar events, anniversaries, subscribed calendars and air quality settings, and large backups import from the web page again; the website opens with the user guide in 7 languages.",
-    "es": "Las copias de configuración incluyen ahora eventos, aniversarios, calendarios suscritos y calidad del aire, y las copias grandes vuelven a importarse desde la web; el sitio abre con el manual en 7 idiomas.",
-    "fr": "Les sauvegardes incluent désormais événements, anniversaires, calendriers abonnés et qualité de l’air ; les grosses sauvegardes s’importent à nouveau ; le site s’ouvre sur le mode d’emploi en 7 langues.",
-    "ja": "設定のバックアップに予定・記念日・購読カレンダー・空気質の設定を追加し、大きな設定も Web から読み込めるように修正。サイトのトップを 7 言語の取扱説明書に変更。",
-    "ko": "설정 백업에 일정, 기념일, 구독 캘린더, 대기질 설정을 추가하고 큰 설정도 웹에서 다시 가져올 수 있게 했습니다. 사이트 첫 화면을 7개 언어 사용 설명서로 바꿨습니다.",
-    "zh": "配置备份补全日程、纪念日、订阅日历和空气质量设置，网页导入大配置不再失败；网站首页改为 7 种语言的使用说明。"
+    "de": "Bessere Speicherverwaltung für Radio und HTTPS, sicherer HLS-Stopp, neue Speicherdiagnose und Wiederherstellung bei Importfehlern. Langes Drücken ändert die Lautstärke nicht mehr.",
+    "en": "Improved memory sharing between radio and HTTPS, safer HLS shutdown, new memory diagnostics and rollback for failed imports. Holding the volume slider no longer changes the volume.",
+    "es": "Mejor gestión de memoria para radio y HTTPS, parada segura de HLS, diagnóstico de memoria y recuperación si falla la importación. Una pulsación larga ya no cambia el volumen.",
+    "fr": "Mémoire mieux partagée entre radio et HTTPS, arrêt HLS plus sûr, diagnostic mémoire et restauration en cas d’échec de l’import. Un appui long ne change plus le volume.",
+    "ja": "ラジオと HTTPS のメモリ管理、HLS 停止処理を改善。メモリ診断と設定の復元機能を追加し、長押しで音量が変わる問題を修正。",
+    "ko": "라디오와 HTTPS 메모리 관리 및 HLS 종료 처리를 개선했습니다. 메모리 진단과 설정 가져오기 실패 시 복원 기능을 추가하고 길게 누를 때 음량이 바뀌는 문제를 수정했습니다.",
+    "zh": "优化网络电台与 HTTPS 内存调度，修复 HLS 停播时的资源释放问题。新增内存诊断、配置导入失败回滚，并修复长按音量条误调音量。"
   }
 }

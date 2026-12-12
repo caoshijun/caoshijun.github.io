@@ -304,6 +304,7 @@
   "device.minimumHeap": "Minimaler freier Speicher",
   "device.largestHeap": "Größter freier Block",
   "device.usableHeap": "Zuteilbarer Speicher (jetzt / größter Block / Minimum)",
+  "device.memoryDetails": "DMA / IRAM frei · HLS-Stack frei · Geschätzte Fragmentierung · Aktive Aufgabe · Letzter Speicherfehler",
   "device.stacks": "Kleinster freier Task-Stack (Hauptschleife / Daten / Radio)",
   "device.uptime": "Betriebszeit",
   "device.cpu": "CPU-Auslastung",
@@ -1042,6 +1043,7 @@
   "update.changelog": "Neuerungen",
   "update.dismiss": "Diese Version ignorieren",
   "update.usbOnly": "Aktualisiert wird vom Computer per USB im Web-Installer (für Updates über das Netz fehlt der Speicher). Erase device nicht ankreuzen, um die Einstellungen zu behalten.",
+  "about.v336": "Bessere Speicherverwaltung für Radio und HTTPS, sicherer HLS-Stopp, neue Speicherdiagnose und Wiederherstellung bei Importfehlern. Langes Drücken ändert die Lautstärke nicht mehr.",
   "about.v335": "Konfigurationssicherungen enthalten jetzt Termine, Jahrestage, abonnierte Kalender und Luftqualität, große Sicherungen lassen sich wieder über die Webseite importieren; die Website beginnt mit der Anleitung in 7 Sprachen.",
   "about.v334": "Statistik enthält jetzt die Anzeigesprache (Geräte) und die Sprache der Installer-Seite (Flashvorgänge); die Webseite meldet keine „Neue Version“ mehr, wenn die Firmware aktuell ist.",
   "about.v333": "Update-Prüfung (wöchentlich, im Menü und auf der Webseite angezeigt, abschaltbar); der Installer behält frühere Versionen zum manuellen Flashen."

@@ -304,6 +304,7 @@
   "device.minimumHeap": "Lowest free memory",
   "device.largestHeap": "Largest free block",
   "device.usableHeap": "Allocatable memory (now / largest block / lowest)",
+  "device.memoryDetails": "Free DMA / IRAM · Last HLS stack margin · Estimated fragmentation · Resource owner · Last memory error",
   "device.stacks": "Lowest free task stack (main loop / data / radio)",
   "device.uptime": "Uptime",
   "device.cpu": "CPU usage",
@@ -1042,6 +1043,7 @@
   "update.changelog": "What’s new",
   "update.dismiss": "Ignore this version",
   "update.usbOnly": "Updating is done from a computer over USB in the web installer (the device has no room for over-the-air updates). Leave Erase device unticked to keep the settings.",
+  "about.v336": "Improved memory sharing between radio and HTTPS, safer HLS shutdown, new memory diagnostics and rollback for failed imports. Holding the volume slider no longer changes the volume.",
   "about.v335": "Configuration backups now include calendar events, anniversaries, subscribed calendars and air quality settings, and large backups import from the web page again; the website opens with the user guide in 7 languages.",
   "about.v334": "Statistics now include the display language (devices) and the installer page language (flashes); the web page no longer shows “New version” when the firmware is up to date.",
   "about.v333": "Update check (weekly, shown in the menu and the web page, can be turned off); the installer keeps earlier releases so an older firmware can be flashed by hand."

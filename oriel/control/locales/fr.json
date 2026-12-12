@@ -304,6 +304,7 @@
   "device.minimumHeap": "Mémoire libre minimale",
   "device.largestHeap": "Plus grand bloc libre",
   "device.usableHeap": "Mémoire allouable (actuelle / plus grand bloc / minimum)",
+  "device.memoryDetails": "DMA / IRAM libres · Pile HLS libre · Fragmentation estimée · Tâche active · Dernière erreur mémoire",
   "device.stacks": "Pile de tâche libre minimale (boucle principale / données / radio)",
   "device.uptime": "Durée de fonctionnement",
   "device.cpu": "Utilisation du processeur",
@@ -1042,6 +1043,7 @@
   "update.changelog": "Nouveautés",
   "update.dismiss": "Ignorer cette version",
   "update.usbOnly": "La mise à jour se fait depuis un ordinateur par USB dans l’installateur web (pas de place pour une mise à jour réseau). Laissez Erase device décoché pour garder les réglages.",
+  "about.v336": "Mémoire mieux partagée entre radio et HTTPS, arrêt HLS plus sûr, diagnostic mémoire et restauration en cas d’échec de l’import. Un appui long ne change plus le volume.",
   "about.v335": "Les sauvegardes incluent désormais événements, anniversaires, calendriers abonnés et qualité de l’air ; les grosses sauvegardes s’importent à nouveau ; le site s’ouvre sur le mode d’emploi en 7 langues.",
   "about.v334": "Les statistiques incluent désormais la langue de l’interface (appareils) et celle de l’installateur (flashages) ; la page web n’affiche plus « Nouvelle version » quand le firmware est à jour.",
   "about.v333": "Vérification des mises à jour (hebdomadaire, dans le menu et la page web, désactivable) ; l’installateur garde les versions précédentes pour un flashage manuel."
